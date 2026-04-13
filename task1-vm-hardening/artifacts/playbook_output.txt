@@ -1,0 +1,2784 @@
+[WARNING]: Skipping plugin (/home/jellyfish/khengyang/qst-devops-
+assignment/task1-vm-hardening/ansible/RHEL9-CIS/filter_plugins/grub_hash.py),
+cannot load: No module named 'passlib'
+
+PLAY [Apply ansible-lockdown hardening] ****************************************
+
+TASK [Gathering Facts] *********************************************************
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : Check OS version and family] ***
+ok: [192.168.68.104] => {
+    "changed": false,
+    "msg": "This role is running against a supported OS OracleLinux 9"
+}
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : Check ansible version] ***
+ok: [192.168.68.104] => {
+    "changed": false,
+    "msg": "This role is running a supported version of ansible 2.17.13 >= 2.10.1"
+}
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : Discover and set container variable if required] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : Load variable for container] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : Output if discovered is a container] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : Check crypto-policy input] ***
+ok: [192.168.68.104] => {
+    "changed": false,
+    "msg": "Crypto policy is a permitted version"
+}
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : Check rhel9cis_bootloader_password variable has been changed] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : Check crypto-policy module input] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : Check password set for vboxuser | password state] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : Check for local account vboxuser | Check for local account] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : Check password set for vboxuser | Assert local password set] ***
+ok: [192.168.68.104] => {
+    "changed": false,
+    "msg": "You have a password set for the vboxuser user or the user is included in the exception list for rule 5.2.4"
+}
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : Check account is not locked for vboxuser | Assert local account not locked] ***
+ok: [192.168.68.104] => {
+    "changed": false,
+    "msg": "The local account vboxuser is not locked or included in the exception list for rule 5.2.4"
+}
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : Check authselect profile name has been updated | Ensure name from default is changed] ***
+ok: [192.168.68.104] => {
+    "changed": false,
+    "msg": "All assertions passed"
+}
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : Check authselect profile is selected | Check current profile] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : Ensure root password is set] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : Ensure root password is set] ***
+ok: [192.168.68.104] => {
+    "changed": false,
+    "msg": "You have a root password set"
+}
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : Gather the package facts] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : Include OS specific variables] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : PRELIM | Include audit specific variables] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : Pre Audit Setup | Setup the LE audit] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : Pre Audit Setup | Ensure existence of {{ audit_conf_dir }}] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : Pre Audit Setup | Install git] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : Pre Audit Setup | Retrieve audit content files from git] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : Pre Audit Setup | Copy to audit content files to server] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : Pre Audit Setup | Unarchive audit content files on server] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : Pre Audit Setup | Get audit content from url] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : Pre Audit Setup | Check for goss file] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : Pre Audit Setup | If audit ensure goss is available] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : Pre Audit Setup | Copy ansible default vars values to test audit] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : Pre Audit | Run pre_remediation audit RHEL9-CIS] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : Pre Audit | Capture audit data if json format] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : Pre Audit | Set Fact for audit summary] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : Pre Audit | Capture audit data if documentation format] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : Pre Audit | Set Fact for audit summary] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : POST | FETCH | Fetch files and copy to controller] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : POST | FETCH | Copy files to location available to managed node] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : POST | FETCH | Fetch files and copy to controller | Warning if issues with fetch_audit_files] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : FETCH_AUDIT_FILES | AUDIT | Set fact for manual task warning.] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : Audit_only | Show Audit Summary] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : Audit_only | Stop task for host as audit_only selected] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : PRELIM | AUDIT | Interactive Users] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : PRELIM | AUDIT | Interactive Users (reformat)] ***
+ok: [192.168.68.104] => (item=vboxuser:1000:/home/vboxuser)
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : PRELIM | AUDIT | Interactive User accounts home directories] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : PRELIM | AUDIT | Interactive UIDs] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : PRELIM | AUDIT | Capture /etc/password variables] ***
+included: /home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS/tasks/parse_etc_password.yml for 192.168.68.104
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : PRELIM | 5.5.2 | 6.2.7 | 6.2.8 | 6.2.20 | Parse /etc/passwd] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : PRELIM | 5.4.2 | 7.2.8 | Split passwd entries] ***
+ok: [192.168.68.104] => (item=root:x:0:0:root:/root:/bin/bash)
+ok: [192.168.68.104] => (item=bin:x:1:1:bin:/bin:/sbin/nologin)
+ok: [192.168.68.104] => (item=daemon:x:2:2:daemon:/sbin:/sbin/nologin)
+ok: [192.168.68.104] => (item=adm:x:3:4:adm:/var/adm:/sbin/nologin)
+ok: [192.168.68.104] => (item=lp:x:4:7:lp:/var/spool/lpd:/sbin/nologin)
+ok: [192.168.68.104] => (item=sync:x:5:0:sync:/sbin:/bin/sync)
+ok: [192.168.68.104] => (item=shutdown:x:6:0:shutdown:/sbin:/sbin/shutdown)
+ok: [192.168.68.104] => (item=halt:x:7:0:halt:/sbin:/sbin/halt)
+ok: [192.168.68.104] => (item=mail:x:8:12:mail:/var/spool/mail:/sbin/nologin)
+ok: [192.168.68.104] => (item=operator:x:11:0:operator:/root:/sbin/nologin)
+ok: [192.168.68.104] => (item=games:x:12:100:games:/usr/games:/sbin/nologin)
+ok: [192.168.68.104] => (item=ftp:x:14:50:FTP User:/var/ftp:/sbin/nologin)
+ok: [192.168.68.104] => (item=nobody:x:65534:65534:Kernel Overflow User:/:/sbin/nologin)
+ok: [192.168.68.104] => (item=systemd-coredump:x:999:999:systemd Core Dumper:/:/sbin/nologin)
+ok: [192.168.68.104] => (item=dbus:x:81:81:System message bus:/:/sbin/nologin)
+ok: [192.168.68.104] => (item=polkitd:x:998:998:User for polkitd:/:/sbin/nologin)
+ok: [192.168.68.104] => (item=rtkit:x:172:172:RealtimeKit:/:/sbin/nologin)
+ok: [192.168.68.104] => (item=pipewire:x:997:996:PipeWire System Daemon:/run/pipewire:/usr/sbin/nologin)
+ok: [192.168.68.104] => (item=sssd:x:996:995:User for sssd:/:/sbin/nologin)
+ok: [192.168.68.104] => (item=geoclue:x:995:994:User for geoclue:/var/lib/geoclue:/sbin/nologin)
+ok: [192.168.68.104] => (item=tss:x:59:59:Account used for TPM access:/:/usr/sbin/nologin)
+ok: [192.168.68.104] => (item=setroubleshoot:x:994:993:SELinux troubleshoot server:/var/lib/setroubleshoot:/usr/sbin/nologin)
+ok: [192.168.68.104] => (item=libstoragemgmt:x:992:992:daemon account for libstoragemgmt:/:/usr/sbin/nologin)
+ok: [192.168.68.104] => (item=stapunpriv:x:159:159:systemtap unprivileged user:/var/lib/stapunpriv:/sbin/nologin)
+ok: [192.168.68.104] => (item=flatpak:x:991:991:Flatpak system helper:/:/usr/sbin/nologin)
+ok: [192.168.68.104] => (item=pesign:x:990:990:Group for the pesign signing daemon:/run/pesign:/sbin/nologin)
+ok: [192.168.68.104] => (item=sshd:x:74:74:Privilege-separated SSH:/usr/share/empty.sshd:/usr/sbin/nologin)
+ok: [192.168.68.104] => (item=chrony:x:989:989:chrony system user:/var/lib/chrony:/sbin/nologin)
+ok: [192.168.68.104] => (item=tcpdump:x:72:72::/:/sbin/nologin)
+ok: [192.168.68.104] => (item=vboxuser:x:1000:1000::/home/vboxuser:/bin/bash)
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : PRELIM | PATCH | Ensure python3-libselinux is installed] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : PRELIM | AUDIT | Section 1.1 | Create list of mount points] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : PRELIM | AUDIT | Section 1.1 | Retrieve mount options - call mount] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : PRELIM | AUDIT | Section 1.1 | Retrieve mount options - build fact] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : PRELIM | AUDIT | Debug of mount variables to assist in troubleshooting] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : PRELIM | PATCH | Update to latest gpg keys] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : PRELIM | AUDIT | Import gpg keys | get data] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : PRELIM | AUDIT | Import gpg keys | Check Package] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : PRELIM | PATCH | Force keys to be imported] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : PRELIM | AUDIT | Check systemd coredump] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : PRELIM | PATCH | Install crypto-policies | pkgs present] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : PRELIM | AUDIT | Gather system-wide crypto-policy] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : PRELIM | AUDIT | Gather system-wide crypto-policy | set fact system policy] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : PRELIM | AUDIT | Gather system-wide crypto-policy module | set fact system policy submodule] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : PRELIM | AUDIT | Check whether machine is UEFI-based] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : PRELIM | AUDIT | Set legacy boot and grub path | Bios] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : PRELIM | AUDIT | Set grub fact | UEFI] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : PRELIM | AUDIT | Discover Gnome Desktop Environment] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : PRELIM | PATCH | Install dconf if gui installed] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : PRELIM | AUDIT | Discover is wireless adapter on system] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : PRELIM | PATCH | Install Network-Manager | if wireless adapter present] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : PRELIM | PATCH | Install Cronie] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : PRELIM | PATCH | SSH Config file is not exist] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : PRELIM | PATCH | sshd_config.d/50-redhat.conf exists] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : PRELIM | AUDIT | Capture pam security related files] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : PRELIM | AUDIT | Gather UID 0 accounts other than root] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : PRELIM | PATCH | Create journald config directory] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : PRELIM | PATCH | Configure System Accounting (auditd)] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : PRELIM | AUDIT | Discover audit logfile] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : PRELIM | AUDIT | Audit conf and rules files | list files] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : PRELIM | AUDIT | Capture UID_MIN from /etc/login.defs] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : PRELIM | AUDIT | Capture UID_MAX from /etc/login.defs] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : PRELIM | AUDIT | Set facts for interactive UID/GID ranges] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : PRELIM | AUDIT | Gather the package facts after prelim] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 1.1.1.1 | PATCH | Ensure cramfs kernel module is not available | Edit modprobe config] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 1.1.1.1 | PATCH | Ensure cramfs kernel module is not available | blacklist] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 1.1.1.1 | PATCH | Ensure cramfs kernel module is not available | Disable cramfs] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 1.1.1.2 | PATCH | Ensure freevxfs kernel module is not available | Edit modprobe config] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 1.1.1.2 | PATCH | Ensure freevxfs kernel module is not available | blacklist] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 1.1.1.2 | PATCH | Ensure freevxfs kernel module is not available | Disable freevxfs] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 1.1.1.3 | PATCH | Ensure hfs kernel module is not available | Edit modprobe config] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 1.1.1.3 | PATCH | Ensure hfs kernel module is not available | blacklist] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 1.1.1.3 | PATCH | Ensure hfs kernel module is not available | Disable hfs] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 1.1.1.4 | PATCH | Ensure hfsplus kernel module is not available | Edit modprobe config] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 1.1.1.4 | PATCH | Ensure hfsplus kernel module is not available | blacklist] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 1.1.1.4 | PATCH | Ensure hfsplus kernel module is not available | Disable hfsplus] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 1.1.1.5 | PATCH | Ensure jffs2 kernel module is not available | Edit modprobe config] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 1.1.1.5 | PATCH | Ensure jffs2 kernel module is not available | blacklist] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 1.1.1.5 | PATCH | Ensure jffs2 kernel module is not available | Disable jffs2] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 1.1.1.6 | PATCH | Ensure squashfs kernel module is not available | Edit modprobe config] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 1.1.1.6 | PATCH | Ensure squashfs kernel module is not available | blacklist] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 1.1.1.6 | PATCH | Ensure squashfs kernel module is not available | Disable squashfs] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 1.1.1.7 | PATCH | Ensure udf kernel module is not available | Edit modprobe config] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 1.1.1.7 | PATCH | Ensure udf kernel module is not available | blacklist] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 1.1.1.7 | PATCH | Ensure udf kernel module is not available | Disable udf] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 1.1.1.8 | PATCH | Ensure usb-storage kernel module is not available | Edit modprobe config] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 1.1.1.8 | PATCH | Ensure usb-storage kernel module is not available | blacklist] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 1.1.1.8 | PATCH | Ensure usb-storage kernel module is not available | Disable usb] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 1.1.1.9 | PATCH | Ensure unused filesystems kernel modules are not available | Add discovery script] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 1.1.1.9 | AUDIT | Ensure unused filesystems kernel modules are not available | Run discovery script] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 1.1.1.9 | AUDIT | Ensure unused filesystems kernel modules are not available | Output Warning] ***
+ok: [192.168.68.104] => {
+    "msg": [
+        "Warning!! Discovered loaded Filesystem modules that need attention. This is a manual task",
+        "### Script can be found at /var/fs_with_cves.sh ##",
+        "",
+        "-- Audit Result: --",
+        "  ** REVIEW the following **",
+        "  - Kernel module: \"erofs\" is not fully disabled ",
+        "  - Kernel module: \"nls\" is not fully disabled ",
+        "  - Kernel module: \"gfs2\" is not fully disabled  <- CVE exists!",
+        "  - Kernel module: \"pstore\" is not fully disabled ",
+        "  - Kernel module: \"9p\" is not fully disabled ",
+        "  - Kernel module: \"lockd\" is not fully disabled ",
+        "  - Kernel module: \"btrfs\" is not fully disabled ",
+        "  - Kernel module: \"fat\" is not fully disabled  <- CVE exists!",
+        "  - Kernel module: \"smb\" is not fully disabled ",
+        "  - Kernel module: \"afs\" is not fully disabled  <- CVE exists!",
+        "  - Kernel module: \"nfs\" is not fully disabled ",
+        "  - Kernel module: \"ecryptfs\" is not fully disabled ",
+        "  - Kernel module: \"netfs\" is not fully disabled ",
+        "  - Kernel module: \"vboxsf\" is not fully disabled ",
+        "  - Kernel module: \"jbd2\" is not fully disabled ",
+        "  - Kernel module: \"nfsd\" is not fully disabled  <- CVE exists!",
+        "  - Kernel module: \"nfs_common\" is not fully disabled  <- CVE exists!",
+        "  - Kernel module: \"fuse\" is not fully disabled  <- CVE exists!",
+        "  - Kernel module: \"exfat\" is not fully disabled  <- CVE exists!",
+        "  - Kernel module: \"overlay\" is not fully disabled ",
+        "  - Kernel module: \"ocfs2\" is not fully disabled ",
+        "  - Kernel module: \"ceph\" is not fully disabled  <- CVE exists!",
+        "  - Kernel module: \"isofs\" is not fully disabled ",
+        "  - Kernel module: \"cachefiles\" is not fully disabled ",
+        "  - Kernel module: \"dlm\" is not fully disabled "
+    ]
+}
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 1.1.1.9 | AUDIT | Set fact for manual task warning.] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 1.1.2.1.1 | AUDIT | Ensure /tmp is a separate partition | check for mount] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 1.1.2.1.1 | AUDIT | Ensure /tmp is a separate partition | Absent] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 1.1.2.1.1 | AUDIT | Set fact for manual task warning.] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 1.1.2.1.2 | PATCH | Ensure nodev option set on /tmp partition] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 1.1.2.1.3 | PATCH | Ensure nosuid option set on /tmp partition] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 1.1.2.1.4 | PATCH | Ensure noexec option set on /tmp partition] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : "1.1.2.1.1 | PATCH | Ensure /tmp is configured
+1.1.2.1.2 | PATCH | Ensure nodev option set on /tmp partition
+1.1.2.1.3 | PATCH | Ensure noexec option set on /tmp partition
+1.1.2.1.4 | PATCH | Ensure nosuid option set on /tmp partition"] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 1.1.2.2.1 | AUDIT | Ensure /dev/shm is a separate partition | check for mount] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 1.1.2.2.1 | AUDIT | Ensure /dev/shm is a separate partition | Absent] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 1.1.2.2.1 | AUDIT | Set fact for manual task warning.] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 1.1.2.2.2 | PATCH | Ensure nodev option set on /dev/shm partition] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 1.1.2.2.3 | PATCH | Ensure nosuid option set on /dev/shm partition] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 1.1.2.2.4 | PATCH | Ensure noexec option set on /dev/shm partition] ***
+changed: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 1.1.2.3.1 | AUDIT | Ensure /home is a separate partition | check for mount] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 1.1.2.3.1 | AUDIT | Ensure /home is a separate partition | Absent] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 1.1.2.3.1 | AUDIT | Set fact for manual task warning.] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 1.1.2.3.2 | PATCH | Ensure nodev option set on /home partition] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 1.1.2.3.3 | PATCH | Ensure nosuid option set on /home partition] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 1.1.2.4.1 | AUDIT | Ensure /var is a separate partition | check for mount] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 1.1.2.4.1 | AUDIT | Ensure /var is a separate partition | Absent] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 1.1.2.4.1 | AUDIT | Set fact for manual task warning.] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 1.1.2.4.2 | PATCH | Ensure nodev option set on /var partition] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 1.1.2.4.3 | PATCH | Ensure nosuid option set on /var partition] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 1.1.2.5.1 | AUDIT | Ensure /var/tmp is a separate partition | check for mount] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 1.1.2.5.1 | AUDIT | Ensure /var/tmp is a separate partition | Absent] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 1.1.2.5.1 | AUDIT | Set fact for manual task warning.] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 1.1.2.5.2 | PATCH | Ensure nodev option set on /var/tmp partition] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 1.1.2.5.3 | PATCH | Ensure nosuid option set on /var/tmp partition] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 1.1.2.5.4 | PATCH | Ensure noexec option set on /var/tmp partition] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 1.1.2.6.1 | AUDIT | Ensure /var/log is a separate partition | check for mount] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 1.1.2.6.1 | AUDIT | Ensure /var/log is a separate partition | Absent] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 1.1.2.6.1 | AUDIT | Set fact for manual task warning.] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 1.1.2.6.2 | PATCH | Ensure nodev option set on /var/log partition] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 1.1.2.6.3 | PATCH | Ensure nosuid option set on /var/log partition] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 1.1.2.6.4 | PATCH | Ensure noexec option set on /var/log partition] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 1.1.2.7.1 | AUDIT | Ensure /var/log/audit is a separate partition | check for mount] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 1.1.2.7.1 | AUDIT | Ensure /var/log/audit is a separate partition | Absent] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 1.1.2.7.1 | AUDIT | Set fact for manual task warning.] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 1.1.2.7.2 | PATCH | Ensure nodev option set on /var/log/audit partition] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 1.1.2.7.3 | PATCH | Ensure nosuid option set on /var/log/audit partition] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 1.1.2.7.4 | PATCH | Ensure noexec option set on /var/log/audit partition] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 1.2.1.1 | AUDIT | Ensure GPG keys are configured | List installed pubkey keys] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 1.2.1.1 | AUDIT | Ensure GPG keys are configured | Query found keys] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 1.2.1.1 | AUDIT | Ensure GPG keys are configured | If expected keys fail] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 1.2.1.2 | AUDIT | Ensure gpgcheck is globally activated | Find repos] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 1.2.1.2 | PATCH | Ensure gpgcheck is globally activated | Update yum.repos] ***
+ok: [192.168.68.104] => (item=/etc/yum.repos.d/oracle-linux-ol9.repo)
+ok: [192.168.68.104] => (item=/etc/yum.repos.d/epel.repo)
+ok: [192.168.68.104] => (item=/etc/yum.repos.d/epel-testing.repo)
+ok: [192.168.68.104] => (item=/etc/yum.repos.d/virt-ol9.repo)
+ok: [192.168.68.104] => (item=/etc/yum.repos.d/epel-cisco-openh264.repo)
+ok: [192.168.68.104] => (item=/etc/yum.repos.d/uek-ol9.repo)
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 1.2.1.3 | PATCH | Ensure repo_gpgcheck is globally activated | dnf.conf] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 1.2.1.3 | AUDIT| Ensure repo_gpgcheck is globally activated | get repo files] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 1.2.1.3 | PATCH | Ensure repo_gpgcheck is globally activated | amend repo files] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 1.2.1.4 | AUDIT | Ensure package manager repositories are configured | Get repo list] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 1.2.1.4 | AUDIT | Ensure package manager repositories are configured | Display repo list] ***
+ok: [192.168.68.104] => {
+    "msg": [
+        "Warning!! Below are the configured repos. Please review and make sure all align with site policy",
+        [
+            "repo id             repo name",
+            "epel                Extra Packages for Enterprise Linux 9 - x86_64",
+            "epel-cisco-openh264 Extra Packages for Enterprise Linux 9 openh264 (From Cisco) - x86_64",
+            "ol9_UEKR8           Oracle Linux 9 UEK Release 8 (x86_64)",
+            "ol9_appstream       Oracle Linux 9 Application Stream Packages (x86_64)",
+            "ol9_baseos_latest   Oracle Linux 9 BaseOS Latest (x86_64)"
+        ]
+    ]
+}
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 1.2.1.4 | AUDIT | Set fact for manual task warning.] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 1.2.2.1 | PATCH | Ensure updates, patches, and additional security software are installed] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 1.3.1.1 | PATCH | Ensure SELinux is installed] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 1.3.1.2 | PATCH | Ensure SELinux is not disabled in bootloader configuration] ***
+ok: [192.168.68.104] => (item=selinux=0)
+ok: [192.168.68.104] => (item=enforcing=0)
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 1.3.1.3 | PATCH | Ensure SELinux policy is configured] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 1.3.1.4 | PATCH | Ensure the SELinux state is not disabled] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 1.3.1.5 | PATCH | Ensure the SELinux state is enforcing] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 1.3.1.6 | AUDIT | Ensure no unconfined services exist | Find the unconfined services] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 1.3.1.6 | AUDIT | Ensure no unconfined services exist | Message on unconfined services] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 1.3.1.6 | AUDIT | Set fact for manual task warning.] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 1.3.1.7 | PATCH | Ensure the MCS Translation Service (mcstrans) is not installed] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 1.3.1.8 | PATCH | Ensure SETroubleshoot is not installed] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 1.4.1 | PATCH | Ensure bootloader password is set] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 1.4.2 | PATCH | Ensure permissions on bootloader config are configured | bios based system] ***
+ok: [192.168.68.104] => (item={'path': 'grub.cfg', 'mode': 'u-x,go-rwx'})
+ok: [192.168.68.104] => (item={'path': 'grubenv', 'mode': 'u-x,go-rwx'})
+ok: [192.168.68.104] => (item={'path': 'user.cfg', 'mode': 'u-x,go-rwx'})
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 1.4.2 | AUDIT | Ensure permissions on bootloader config are configured | efi based system | capture current state] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 1.4.2 | PATCH | Ensure permissions on bootloader config are configured | efi based system | Build Options] ***
+skipping: [192.168.68.104] => (item=umask=0077) 
+skipping: [192.168.68.104] => (item=fmask=0077) 
+skipping: [192.168.68.104] => (item=uid=0) 
+skipping: [192.168.68.104] => (item=gid=0) 
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 1.4.2 | PATCH | Ensure permissions on bootloader config are configured | efi based system | Add mount options] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 1.5.1 | PATCH | Ensure address space layout randomization (ASLR) is enabled] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 1.5.1 | PATCH | Ensure address space layout randomization (ASLR) is enabled] ***
+ok: [192.168.68.104] => {
+    "msg": "Control being set via Handler 'update sysctl' which writes to /etc/sysctl.d/60-kernel_sysctl.conf"
+}
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 1.5.2 | PATCH | Ensure ptrace_scope is restricted] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 1.5.2 | PATCH | Ensure ptrace_scope is restricted] ***
+ok: [192.168.68.104] => {
+    "msg": "Control being set via Handler 'update sysctl' which writes to /etc/sysctl.d/60-kernel_sysctl.conf"
+}
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 1.5.3 | PATCH | Ensure core dump backtraces are disabled] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 1.5.4 | PATCH | Ensure core dump storage is disabled] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 1.6.1 | AUDIT | Ensure system-wide crypto policy is not legacy] ***
+ok: [192.168.68.104] => {
+    "msg": "Captured in prelim to ensure not LEGACY. Runs handler to update"
+}
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 1.6.2 | PATCH | Ensure system wide crypto policy is not set in sshd configuration] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 1.6.3 | PATCH | Ensure system wide crypto policy disables sha1 hash and signature support] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 1.6.3 | PATCH | Ensure system wide crypto policy disables sha1 hash and signature support | submodule to crypto policy modules] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 1.6.4 | PATCH | Ensure system wide crypto policy disables macs less than 128 bits | Add submodule exclusion] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 1.6.4 | PATCH | Ensure system wide crypto policy disables macs less than 128 bits | submodule to crypto policy modules] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 1.6.5 | PATCH | Ensure system wide crypto policy disables cbc for ssh | Add submodule exclusion] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 1.6.5 | PATCH | Ensure system wide crypto policy disables cbc for ssh | submodule to crypto policy modules] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 1.6.6 | PATCH | Ensure system wide crypto policy disables chacha20-poly1305 for ssh | Add submodule exclusion] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 1.6.6 | PATCH | Ensure system wide crypto policy disables chacha20-poly1305 for ssh | submodule to crypto policy modules] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 1.6.7 | PATCH | Ensure system wide crypto policy disables EtM for ssh | Add submodule exclusion] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 1.6.7 | PATCH | Ensure system wide crypto policy disables EtM for ssh | submodule to crypto policy modules] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 1.7.1 | PATCH | Ensure message of the day is configured properly] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 1.7.2 | PATCH | Ensure local login warning banner is configured properly] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 1.7.3 | PATCH | Ensure remote login warning banner is configured properly] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 1.7.4 | PATCH | Ensure permissions on /etc/motd are configured] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 1.7.5 | PATCH | Ensure permissions on /etc/issue are configured] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 1.7.6 | PATCH | Ensure permissions on /etc/issue.net are configured] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 1.8.1 | PATCH | Ensure GNOME Display Manager is removed] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 1.8.2 | PATCH | Ensure GDM login banner is configured | gdm profile] ***
+skipping: [192.168.68.104] => (item={'regexp': 'user-db', 'line': 'user-db:user'}) 
+skipping: [192.168.68.104] => (item={'regexp': 'system-db', 'line': 'system-db:gdm'}) 
+skipping: [192.168.68.104] => (item={'regexp': 'file-db', 'line': 'file-db:/usr/share/gdm/greeter-dconf-defaults'}) 
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 1.8.2 | PATCH | Ensure GDM login banner is configured | gdm profile] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 1.8.3 | PATCH | Ensure GDM disable-user-list option is enabled] ***
+skipping: [192.168.68.104] => (item={'file': '/etc/dconf/profile/gdm', 'regexp': 'user-db', 'line': 'user-db:user'}) 
+skipping: [192.168.68.104] => (item={'file': '/etc/dconf/profile/gdm', 'regexp': 'system-db', 'line': 'system-db:gdm'}) 
+skipping: [192.168.68.104] => (item={'file': '/etc/dconf/profile/gdm', 'regexp': 'file-db', 'line': 'file-db:/usr/share/gdm/greeter-dconf-defaults'}) 
+skipping: [192.168.68.104] => (item={'file': '/etc/dconf/db/gdm.d/00-login-screen', 'regexp': '\\[org\\/gnome\\/login-screen\\]', 'line': '[org/gnome/login-screen]'}) 
+skipping: [192.168.68.104] => (item={'file': '/etc/dconf/db/gdm.d/00-login-screen', 'regexp': 'disable-user-list=', 'line': 'disable-user-list=true'}) 
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 1.8.4 | PATCH | Ensure GDM screen locks when the user is idle | User profile] ***
+skipping: [192.168.68.104] => (item={'regexp': '^user-db', 'line': 'user-db:user'}) 
+skipping: [192.168.68.104] => (item={'regexp': '^system-db', 'line': 'system-db:local'}) 
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 1.8.4 | PATCH | Ensure GDM screen locks when the user is idle | Make db directory] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 1.8.4 | PATCH | Ensure GDM screen locks when the user is idle | Make conf file] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 1.8.5 | PATCH | Ensure GDM screen locks cannot be overridden | Make lock directory] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 1.8.5 | PATCH | Ensure GDM screen locks cannot be overridden | Make lock file] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 1.8.6 | PATCH | Ensure GDM automatic mounting of removable media is disabled] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 1.8.7 | PATCH | Ensure GDM disabling automatic mounting of removable media is not overridden | Make lock directory] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 1.8.7 | PATCH | Ensure GDM disabling automatic mounting of removable media is not overridden | Make lock file] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 1.8.8 | PATCH | Ensure GDM autorun-never is enabled | Make directory] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 1.8.8 | PATCH | Ensure GDM autorun-never is enabled | Make conf file] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 1.8.9 | PATCH | Ensure GDM autorun-never is not overridden | Make lock directory] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 1.8.9 | PATCH | Ensure GDM autorun-never is not overridden | Make lockfile] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 1.8.10 | PATCH | Ensure XDMCP is not enabled] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 2.1.1 | PATCH | Ensure autofs services are not in use | Remove Package] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 2.1.1 | PATCH | Ensure autofs services are not in use | Mask service] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 2.1.2 | PATCH | Ensure avahi daemon services are not in use | Remove package] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 2.1.2 | PATCH | Ensure avahi daemon services are not in use | Mask service] ***
+skipping: [192.168.68.104] => (item=avahi-daemon.socket) 
+skipping: [192.168.68.104] => (item=avahi-daemon.service) 
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 2.1.3 | PATCH | Ensure dhcp server services are not in use | Remove package] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 2.1.3 | PATCH | Ensure dhcp server services are not in use | Mask service] ***
+skipping: [192.168.68.104] => (item=dhcpd.service) 
+skipping: [192.168.68.104] => (item=dhcpd6.service) 
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 2.1.4 | PATCH | Ensure dns server services are not in use | Remove package] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 2.1.4 | PATCH | Ensure dns server services are not in use | Mask service] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 2.1.5 | PATCH | Ensure dnsmasq server services are not in use | Remove package] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 2.1.5 | PATCH | Ensure dnsmasq server services are not in use | Mask service] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 2.1.6 | PATCH | Ensure samba file server services are not in use | Remove package] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 2.1.6 | PATCH | Ensure samba file server services are not in use | Mask service] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 2.1.7 | PATCH | Ensure ftp server services are not in use | Remove package] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 2.1.7 | PATCH | Ensure ftp server services are not in use | Mask service] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 2.1.8 | PATCH | Ensure message access server services are not in use | Remove package] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 2.1.8 | PATCH | Ensure message access server services are not in use | Mask service] ***
+skipping: [192.168.68.104] => (item=dovecot.socket) 
+skipping: [192.168.68.104] => (item=dovecot.service) 
+skipping: [192.168.68.104] => (item=cyrus-imapd.service) 
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 2.1.9 | PATCH | Ensure network file system services are not in use | Remove package] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 2.1.9 | PATCH | Ensure network file system services are not in use | Mask service] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 2.1.10 | PATCH | Ensure nis server services are not in use | Remove package] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 2.1.10 | PATCH | Ensure nis server services are not in use | Mask service] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 2.1.11 | PATCH | Ensure print server services are not in use | Remove package] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 2.1.11 | PATCH | Ensure print server services are not in use | Mask service] ***
+skipping: [192.168.68.104] => (item=cups.socket) 
+skipping: [192.168.68.104] => (item=cups.service) 
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 2.1.12 | PATCH | Ensure rpcbind services are not in use | Remove package] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 2.1.12 | PATCH | Ensure rpcbind services are not in use | Mask service] ***
+skipping: [192.168.68.104] => (item=rpcbind.service) 
+skipping: [192.168.68.104] => (item=rpcbind.socket) 
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 2.1.13 | PATCH | Ensure rsync services are not in use | Remove package] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 2.1.13 | PATCH | Ensure rsync services are not in use | Mask service] ***
+skipping: [192.168.68.104] => (item=rsyncd.socket) 
+skipping: [192.168.68.104] => (item=rsyncd.service) 
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 2.1.14 | PATCH | Ensure snmp services are not in use | Remove package] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 2.1.14 | PATCH | Ensure snmp services are not in use | Mask service] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 2.1.15 | PATCH | Ensure telnet server services are not in use | Remove package] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 2.1.15 | PATCH | Ensure telnet server services are not in use | Mask service] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 2.1.16 | PATCH | Ensure tftp server services are not in use | Remove package] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 2.1.16 | PATCH | Ensure tftp server services are not in use | Mask service] ***
+skipping: [192.168.68.104] => (item=tftp.socket) 
+skipping: [192.168.68.104] => (item=tftp.service) 
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 2.1.17 | PATCH | Ensure web proxy server services are not in use | Remove package] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 2.1.17 | PATCH | Ensure web proxy server services are not in use | Mask service] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 2.1.18 | PATCH | Ensure web server services are not in use | Remove httpd server] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 2.1.18 | PATCH | Ensure web server services are not in use | Remove nginx server] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 2.1.18 | PATCH | Ensure web server services are not in use | Mask httpd service] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 2.1.18 | PATCH | Ensure web server services are not in use | Mask nginx service] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 2.1.19 | PATCH | Ensure xinetd services are not in use | Remove package] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 2.1.19 | PATCH | Ensure xinetd services are not in use | Mask service] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 2.1.20 | PATCH | Ensure X window server services are not in use] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 2.1.21 | PATCH | Ensure mail transfer agents are configured for local-only mode] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 2.1.22 | AUDIT | Ensure only approved services are listening on a network interface | Get list of services] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 2.1.22 | AUDIT | Ensure only approved services are listening on a network interface | Display list of services] ***
+ok: [192.168.68.104] => {
+    "msg": [
+        "Warning!! Below are the list of services, both active and inactive",
+        "Please review to make sure all are essential",
+        [
+            "  UNIT                               LOAD   ACTIVE SUB     DESCRIPTION",
+            "  atd.service                        loaded active running Deferred execution scheduler",
+            "  auditd.service                     loaded active running Security Auditing Service",
+            "  chronyd.service                    loaded active running NTP client/server",
+            "  crond.service                      loaded active running Command Scheduler",
+            "  dbus-broker.service                loaded active running D-Bus System Message Bus",
+            "  dracut-shutdown.service            loaded active exited  Restore /run/initramfs on shutdown",
+            "  firewalld.service                  loaded active running firewalld - dynamic firewall daemon",
+            "  getty@tty1.service                 loaded active running Getty on tty1",
+            "  kdump.service                      loaded active exited  Crash recovery kernel arming",
+            "  kmod-static-nodes.service          loaded active exited  Create List of Static Device Nodes",
+            "  libstoragemgmt.service             loaded active running libstoragemgmt plug-in server daemon",
+            "  lvm2-monitor.service               loaded active exited  Monitoring of LVM2 mirrors, snapshots etc. using dmeventd or progress polling",
+            "  mcelog.service                     loaded active running Machine Check Exception Logging Daemon",
+            "  NetworkManager-dispatcher.service  loaded active running Network Manager Script Dispatcher Service",
+            "  NetworkManager-wait-online.service loaded active exited  Network Manager Wait Online",
+            "  NetworkManager.service             loaded active running Network Manager",
+            "  nis-domainname.service             loaded active exited  Read and set NIS domainname from /etc/sysconfig/network",
+            "  plymouth-quit-wait.service         loaded active exited  Hold until boot process finishes up",
+            "  plymouth-quit.service              loaded active exited  Terminate Plymouth Boot Screen",
+            "  plymouth-read-write.service        loaded active exited  Tell Plymouth To Write Out Runtime Data",
+            "  plymouth-start.service             loaded active exited  Show Plymouth Boot Screen",
+            "  polkit.service                     loaded active running Authorization Manager",
+            "  rsyslog.service                    loaded active running System Logging Service",
+            "  sshd.service                       loaded active running OpenSSH server daemon",
+            "  systemd-boot-update.service        loaded active exited  Automatic Boot Loader Update",
+            "  systemd-fsck-root.service          loaded active exited  File System Check on Root Device",
+            "  systemd-journal-flush.service      loaded active exited  Flush Journal to Persistent Storage",
+            "  systemd-journald.service           loaded active running Journal Service",
+            "  systemd-logind.service             loaded active running User Login Management",
+            "  systemd-network-generator.service  loaded active exited  Generate network units from Kernel command line",
+            "  systemd-random-seed.service        loaded active exited  Load/Save OS Random Seed",
+            "  systemd-remount-fs.service         loaded active exited  Remount Root and Kernel File Systems",
+            "  systemd-sysctl.service             loaded active exited  Apply Kernel Variables",
+            "  systemd-tmpfiles-setup-dev.service loaded active exited  Create Static Device Nodes in /dev",
+            "  systemd-tmpfiles-setup.service     loaded active exited  Create Volatile Files and Directories",
+            "  systemd-udev-trigger.service       loaded active exited  Coldplug All udev Devices",
+            "  systemd-udevd.service              loaded active running Rule-based Manager for Device Events and Files",
+            "  systemd-update-utmp.service        loaded active exited  Record System Boot/Shutdown in UTMP",
+            "  systemd-user-sessions.service      loaded active exited  Permit User Sessions",
+            "  systemd-vconsole-setup.service     loaded active exited  Setup Virtual Console",
+            "  tuned.service                      loaded active running Dynamic System Tuning Daemon",
+            "  user-runtime-dir@1000.service      loaded active exited  User Runtime Directory /run/user/1000",
+            "  user@1000.service                  loaded active running User Manager for UID 1000",
+            "",
+            "LOAD   = Reflects whether the unit definition was properly loaded.",
+            "ACTIVE = The high-level unit activation state, i.e. generalization of SUB.",
+            "SUB    = The low-level unit activation state, values depend on unit type.",
+            "43 loaded units listed. Pass --all to see loaded but inactive units, too.",
+            "To show all installed unit files use 'systemctl list-unit-files'."
+        ]
+    ]
+}
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 2.1.22 | AUDIT | Set fact for manual task warning.] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 2.2.1 | PATCH | Ensure ftp client is not installed] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 2.2.2 | PATCH | Ensure ldap client is not installed] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 2.2.3 | PATCH | Ensure nis client is not installed] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 2.2.4 | PATCH | Ensure telnet client is not installed] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 2.2.5 | PATCH | Ensure TFTP client is not installed] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 2.3.1 | PATCH | Ensure time synchronization is in use] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 2.3.2 | PATCH | Ensure chrony is configured] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 2.3.3 | PATCH | Ensure chrony is not run as the root user] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 2.4.1.1 | PATCH | Ensure cron daemon is enabled] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 2.4.1.2 | PATCH | Ensure permissions on /etc/crontab are configured] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 2.4.1.3 | PATCH | Ensure permissions on /etc/cron.hourly are configured] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 2.4.1.4 | PATCH | Ensure permissions on /etc/cron.daily are configured] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 2.4.1.5 | PATCH | Ensure permissions on /etc/cron.weekly are configured] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 2.4.1.6 | PATCH | Ensure permissions on /etc/cron.monthly are configured] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 2.4.1.7 | PATCH | Ensure permissions on /etc/cron.d are configured] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 2.4.1.8 | PATCH | Ensure crontab is restricted to authorized users | Remove cron.deny] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 2.4.1.8 | PATCH | Ensure crontab is restricted to authorized users | Check if cron.allow exists] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 2.4.1.8 | PATCH | Ensure crontab is restricted to authorized users | Ensure cron.allow is restricted to authorized users] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 2.4.2.1 | PATCH | Ensure at is restricted to authorized users | Remove at.deny] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 2.4.2.1 | PATCH | Ensure at is restricted to authorized users | Check if at.allow exists] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 2.4.2.1 | PATCH | Ensure at is restricted to authorized users | Ensure at.allow is restricted to authorized users] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 3.1.1 | PATCH | Ensure IPv6 status is identified | Set vars for sysctl template] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 3.1.1 | AUDIT | Ensure IPv6 status is identified | Message out implementation info] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 3.1.1 | AUDIT | Ensure IPv6 status is identified | Find IPv6 status] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 3.1.1 | PATCH | Ensure IPv6 status is identified | Disable IPV6 via Kernel] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 3.1.2 | PATCH | Ensure wireless interfaces are disabled | Check for network-manager tool] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 3.1.2 | PATCH | Ensure wireless interfaces are disabled | Disable wireless if network-manager installed] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 3.1.2 | PATCH | Ensure wireless interfaces are disabled | Warn about wireless if network-manager not installed] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 3.1.2 | AUDIT | Set fact for manual task warning.] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 3.1.3 | PATCH | Ensure bluetooth services are not in use | pkg] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 3.1.3 | PATCH | Ensure bluetooth services are not in use | mask] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 3.2.1 | PATCH | Ensure dccp kernel module is not available | modprobe] ***
+ok: [192.168.68.104] => (item=install dccp /bin/true)
+ok: [192.168.68.104] => (item=blacklist dccp)
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 3.2.1 | PATCH | Ensure dccp kernel module is not available | blacklist] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 3.2.2 | PATCH | Ensure tipc kernel module is not available | modprobe] ***
+ok: [192.168.68.104] => (item=install tipc /bin/true)
+ok: [192.168.68.104] => (item=blacklist tipc)
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 3.2.2 | PATCH | Ensure tipc kernel module is not available | blacklist] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 3.2.3 | PATCH | Ensure rds kernel module is not available | modprobe] ***
+ok: [192.168.68.104] => (item=install rds /bin/true)
+ok: [192.168.68.104] => (item=blacklist rds)
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 3.2.3 | PATCH | Ensure rds kernel module is not available | blacklist] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 3.2.4 | PATCH | Ensure sctp kernel module is not available | modprobe] ***
+ok: [192.168.68.104] => (item=install sctp /bin/true)
+ok: [192.168.68.104] => (item=blacklist sctp)
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 3.2.4 | PATCH | Ensure sctp kernel module is not available | blacklist] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 3.3.1 | PATCH | Ensure IP forwarding is disabled | Disable IPv4 forwarding | Set Fact] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 3.3.1 | PATCH | Ensure IP forwarding is disabled | Disable IPv4 forwarding] ***
+ok: [192.168.68.104] => {
+    "msg": "Control being set via Handler 'update sysctl' which writes to /etc/sysctl.d/60-netipv4_sysctl.conf"
+}
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 3.3.1 | PATCH | Ensure IP forwarding is disabled | Disable IPv6 forwarding | Set Fact] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 3.3.1 | PATCH | Ensure IP forwarding is disabled | Disable IPv6 forwarding] ***
+ok: [192.168.68.104] => {
+    "msg": "Control being set via Handler 'update sysctl' which writes to /etc/sysctl.d/60-netipv6_sysctl.conf"
+}
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 3.3.2 | PATCH | Ensure packet redirect sending is disabled | Set Fact] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 3.3.2 | PATCH | Ensure packet redirect sending is disabled] ***
+ok: [192.168.68.104] => {
+    "msg": "Control being set via Handler 'update sysctl' which writes to /etc/sysctl.d/60-netipv4_sysctl.conf"
+}
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 3.3.3 | PATCH | Ensure bogus ICMP responses are ignored | Set Fact] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 3.3.3 | PATCH | Ensure bogus ICMP responses are ignored] ***
+ok: [192.168.68.104] => {
+    "msg": "Control being set via Handler 'update sysctl' which writes to /etc/sysctl.d/60-netipv4_sysctl.conf"
+}
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 3.3.4 | PATCH | Ensure broadcast ICMP requests are ignored | Set Fact] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 3.3.4 | PATCH | Ensure broadcast ICMP requests are ignored"] ***
+ok: [192.168.68.104] => {
+    "msg": "Control being set via Handler 'update sysctl' which writes to /etc/sysctl.d/60-netipv4_sysctl.conf"
+}
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 3.3.5 | PATCH | Ensure ICMP redirects are not accepted | Set Fact] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 3.3.5 | PATCH | Ensure ICMP redirects are not accepted] ***
+ok: [192.168.68.104] => {
+    "msg": "Control being set via Handler 'update sysctl' which writes to /etc/sysctl.d/60-netipv4_sysctl.conf"
+}
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 3.3.5 | PATCH | Ensure ICMP redirects are not accepted | IPv6 | Set Fact] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 3.3.5 | PATCH | Ensure ICMP redirects are not accepted | IPv6] ***
+ok: [192.168.68.104] => {
+    "msg": "Control being set via Handler 'update sysctl' which writes to /etc/sysctl.d/60-netipv6_sysctl.conf"
+}
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 3.3.6 | PATCH | Ensure secure ICMP redirects are not accepted | IPv4 | Set Fact] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 3.3.6 | PATCH | Ensure secure ICMP redirects are not accepted | IPv4] ***
+ok: [192.168.68.104] => {
+    "msg": "Control being set via Handler 'update sysctl' which writes to /etc/sysctl.d/60-netipv4_sysctl.conf"
+}
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 3.3.6 | PATCH | Ensure secure ICMP redirects are not accepted | IPv6 | Set Fact] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 3.3.6 | PATCH | Ensure secure ICMP redirects are not accepted | IPv6] ***
+ok: [192.168.68.104] => {
+    "msg": "Control being set via Handler 'update sysctl' which writes to /etc/sysctl.d/60-netipv6_sysctl.conf"
+}
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 3.3.7 | PATCH | Ensure Reverse Path Filtering is enabled | Set Fact] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 3.3.7 | PATCH | Ensure Reverse Path Filtering is enabled] ***
+ok: [192.168.68.104] => {
+    "msg": "Control being set via Handler 'update sysctl' which writes to /etc/sysctl.d/60-netipv4_sysctl.conf"
+}
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 3.3.8 | PATCH | Ensure source routed packets are not accepted | IPv4 | Set Fact] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 3.3.8 | PATCH | Ensure source routed packets are not accepted | IPv4] ***
+ok: [192.168.68.104] => {
+    "msg": "Control being set via Handler 'update sysctl' which writes to /etc/sysctl.d/60-netipv4_sysctl.conf"
+}
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 3.3.8 | PATCH | Ensure source routed packets are not accepted | IPv6 | Set Fact] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 3.3.8 | PATCH | Ensure source routed packets are not accepted | IPv6] ***
+ok: [192.168.68.104] => {
+    "msg": "Control being set via Handler 'update sysctl' which writes to /etc/sysctl.d/60-netipv6_sysctl.conf"
+}
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 3.3.9 | PATCH | Ensure suspicious packets are logged | Set Fact] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 3.3.9 | PATCH | Ensure suspicious packets are logged] ***
+ok: [192.168.68.104] => {
+    "msg": "Control being set via Handler 'update sysctl' which writes to /etc/sysctl.d/60-netipv4_sysctl.conf"
+}
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 3.3.10 | PATCH | Ensure TCP SYN Cookies is enabled | Set Fact] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 3.3.10 | PATCH | Ensure TCP SYN Cookies is enabled] ***
+ok: [192.168.68.104] => {
+    "msg": "Control being set via Handler 'update sysctl' which writes to /etc/sysctl.d/60-netipv4_sysctl.conf"
+}
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 3.3.11 | PATCH | Ensure IPv6 router advertisements are not accepted | IPv6 | Set Fact] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 3.3.11 | PATCH | Ensure IPv6 router advertisements are not accepted | IPv6] ***
+ok: [192.168.68.104] => {
+    "msg": "Control being set via Handler 'update sysctl' which writes to /etc/sysctl.d/60-netipv6_sysctl"
+}
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 4.1.1 | PATCH | Ensure nftables is installed] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 4.1.2 | PATCH | Ensure a single firewall configuration utility is in use | nftables] ***
+skipping: [192.168.68.104] => (item=firewalld) 
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 4.1.2 | PATCH | Ensure a single firewall configuration utility is in use | firewalld] ***
+ok: [192.168.68.104] => (item=nftables)
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 4.1.2 | PATCH | Ensure a single firewall configuration utility is in use | package installed] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 4.1.2 | PATCH | Ensure a single firewall configuration utility is in use | firewalld started and enabled] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 4.2.1 | AUDIT | Ensure firewalld drops unnecessary services and ports | Get list of services and ports] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 4.2.1 | AUDIT | Ensure firewalld drops unnecessary services and ports | Show services and ports] ***
+ok: [192.168.68.104] => {
+    "msg": [
+        "The items below are the services and ports that are accepted, please correct as needed",
+        [
+            "public (active)",
+            "  target: default",
+            "  icmp-block-inversion: no",
+            "  interfaces: enp0s3",
+            "  sources: ",
+            "  services: cockpit dhcpv6-client ssh",
+            "  ports: ",
+            "  protocols: ",
+            "  forward: yes",
+            "  masquerade: no",
+            "  forward-ports: ",
+            "  source-ports: ",
+            "  icmp-blocks: ",
+            "  rich rules: ",
+            "\trule family=\"ipv4\" source address=\"127.0.0.1\" destination NOT address=\"127.0.0.1\" drop",
+            "\trule family=\"ipv6\" source address=\"::1\" destination NOT address=\"::1\" drop"
+        ]
+    ]
+}
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 4.2.2 | PATCH | Ensure firewalld loopback traffic is configured | firewalld] ***
+ok: [192.168.68.104] => (item=rule family="ipv4" source address="127.0.0.1" destination not address="127.0.0.1" drop)
+ok: [192.168.68.104] => (item=rule family="ipv6" source address="::1" destination not address="::1" drop)
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : OPTIONAL | PATCH | Create Table if doesn't exist and required] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 4.3.1 | AUDIT | Ensure nftables base chains exist | Get current chains for INPUT] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 4.3.1 | AUDIT | Ensure nftables base chains exist | Get current chains for FORWARD] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 4.3.1 | AUDIT | Ensure nftables base chains exist | Get current chains for OUTPUT] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 4.3.1 | AUDIT | Ensure nftables base chains exist | Display chains for review] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 4.3.1 | PATCH | Ensure nftables base chains exist | Create chains if needed] ***
+skipping: [192.168.68.104] => (item=nft create chain inet "filter" input { type filter hook input priority 0 \; }) 
+skipping: [192.168.68.104] => (item=nft create chain inet "filter" forward { type filter hook forward priority 0 \; }) 
+skipping: [192.168.68.104] => (item=nft create chain inet "filter" output { type filter hook output priority 0 \; }) 
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 4.3.2 | AUDIT | Ensure nftables established connections are configured | Gather incoming connection rules] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 4.3.2 | AUDIT | Ensure nftables established connections are configured | Gather outbound connection rules] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 4.3.2| PATCH | Ensure nftables established connections are configured | Add input tcp established accept policy] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 4.3.2 | PATCH | Ensure nftables established connections are configured | Add input udp established accept policy] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 4.3.2 | PATCH | Ensure nftables established connections are configured | Add input icmp established accept policy] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 4.3.2 | PATCH | Ensure nftables established connections are configured | Add output tcp new, related, established accept policy] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 4.3.2 | PATCH | Ensure nftables established connections are configured | Add output udp new, related, established accept policy] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 4.3.2 | PATCH | Ensure nftables established connections are configured | Add output icmp new, related, established accept policy] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 4.3.3 | AUDIT | Ensure nftables default deny firewall policy | Check for hook input deny policy] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 4.3.3 | AUDIT | Ensure nftables default deny firewall policy | Check for hook forward deny policy] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 4.3.3 | AUDIT | Ensure nftables default deny firewall policy | Check for hook output deny policy] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 4.3.3 | AUDIT | Ensure nftables default deny firewall policy | Check for SSH allow] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 4.3.3 | PATCH | Ensure nftables default deny firewall policy | Enable SSH traffic] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 4.3.3 | PATCH | Ensure nftables default deny firewall policy | Set hook input deny policy] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 4.3.3 | PATCH | Ensure nftables default deny firewall policy | Create hook forward deny policy] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 4.3.3 | PATCH | Ensure nftables default deny firewall policy | Create hook output deny policy] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 4.3.4 | AUDIT | Ensure nftables loopback traffic is configured | Gather iif lo accept existence | nftables] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 4.3.4 | AUDIT | Ensure nftables loopback traffic is configured | Gather ip saddr existence | nftables] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 4.3.4 | AUDIT | Ensure nftables loopback traffic is configured | Gather ip6 saddr existence | nftables] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 4.3.4 | PATCH | Ensure nftables loopback traffic is configured | Set iif lo accept rule | nftables] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 4.3.4 | PATCH | Ensure nftables loopback traffic is configured | Set ip sddr rule | nftables] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 4.3.4 | PATCH | Ensure nftables loopback traffic is configured | Set ip6 saddr rule | nftables] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.1.1 | PATCH | Ensure permissions on /etc/ssh/sshd_config are configured] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.1.2 | AUDIT | Ensure permissions on SSH private host key files are configured | Find the SSH private host keys] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.1.2 | PATCH | Ensure permissions on SSH private host key files are configured | Set permissions on SSH private host keys] ***
+ok: [192.168.68.104] => (item=/etc/ssh/ssh_host_rsa_key)
+ok: [192.168.68.104] => (item=/etc/ssh/ssh_host_ed25519_key)
+ok: [192.168.68.104] => (item=/etc/ssh/ssh_host_ecdsa_key)
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.1.3 | AUDIT | Ensure permissions on SSH public host key files are configured | Find the SSH public host keys] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.1.3 | PATCH | Ensure permissions on SSH public host key files are configured | Set permissions on SSH public host keys] ***
+ok: [192.168.68.104] => (item=/etc/ssh/ssh_host_rsa_key.pub)
+ok: [192.168.68.104] => (item=/etc/ssh/ssh_host_ecdsa_key.pub)
+ok: [192.168.68.104] => (item=/etc/ssh/ssh_host_ed25519_key.pub)
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.1.4 | PATCH | Ensure sshd Ciphers are configured | Add submodule exclusion] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.1.4 | PATCH | Ensure sshd Ciphers are configured | submodule to crypto policy modules] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.1.5 | PATCH | Ensure sshd KexAlgorithms is configured | Add submodule exclusion] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.1.5 | PATCH | Ensure sshd KexAlgorithms is configured | submodule to crypto policy modules] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.1.6 | PATCH | Ensure sshd KexAlgorithms is configured | Add submodule exclusion] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.1.6 | PATCH | Ensure sshd KexAlgorithms is configured | submodule to crypto policy modules] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.1.7 | PATCH | Ensure sshd access is configured | Add line to sshd_config for allowusers] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.1.7 | PATCH | Ensure sshd access is configured | Add line to sshd_config for allowgroups] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.1.7 | PATCH | Ensure sshd access is configured | Add line to sshd_config for denyusers] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.1.7 | PATCH | Ensure sshd access is configured | Add line to sshd_config for denygroups] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.1.8 | PATCH | Ensure sshd Banner is configured] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.1.9 | PATCH | Ensure sshd ClientAliveInterval and ClientAliveCountMax are configured | Add line in sshd_config for ClientAliveInterval] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.1.9 | PATCH | Ensure sshd ClientAliveInterval and ClientAliveCountMax are configured | Ensure SSH ClientAliveCountMax set to <= 3] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.1.10 | PATCH | Ensure sshd DisableForwarding is enabled | config file] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.1.10 | PATCH | Ensure sshd DisableForwarding is enabled | override] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.1.11 | PATCH | Ensure sshd GSSAPIAuthentication is disabled | redhat file] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.1.11 | PATCH | Ensure sshd GSSAPIAuthentication is disabled | ssh config] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.1.12 | PATCH | Ensure sshd HostbasedAuthentication is disabled] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.1.13 | PATCH | Ensure sshd IgnoreRhosts is enabled] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.1.14 | PATCH | Ensure sshd LoginGraceTime is set to one minute or less] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.1.15 | PATCH | Ensure sshd LogLevel is appropriate] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.1.16 | PATCH | Ensure sshd MaxAuthTries is set to 4 or less] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.1.17 | PATCH | Ensure sshd MaxStartups is configured] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.1.18 | PATCH | Ensure SSH MaxSessions is set to 10 or less] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.1.19 | PATCH | Ensure sshd PermitEmptyPasswords is disabled] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.1.20 | PATCH | Ensure sshd PermitRootLogin is disabled | config file] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.1.20 | PATCH | Ensure sshd PermitRootLogin is disabled | override file] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.1.21 | PATCH | Ensure sshd PermitUserEnvironment is disabled] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.1.22 | PATCH | Ensure SSH PAM is enabled] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.2.1 | PATCH | Ensure sudo is installed] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.2.2 | PATCH | Ensure sudo commands use pty] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.2.3 | PATCH | Ensure sudo log file exists] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.2.4 | AUDIT | Ensure users must provide password for escalation | Discover accts with NOPASSWD] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.2.4 | PATCH | Ensure users must provide password for escalation | Remove nopasswd for accounts not excluded] ***
+ok: [192.168.68.104] => (item=/etc/sudoers)
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.2.5 | AUDIT | Ensure re-authentication for privilege escalation is not disabled globally] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.2.5 | PATCH | Ensure re-authentication for privilege escalation is not disabled globally] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.2.6 | AUDIT | Ensure sudo authentication timeout is configured correctly | Get files with timeout set] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.2.6 | PATCH | Ensure sudo authentication timeout is configured correctly | Set value if no results] ***
+changed: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.2.6 | PATCH | Ensure sudo authentication timeout is configured correctly | Set value if has results] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.2.7 | PATCH | Ensure access to the su command is restricted | Ensure sugroup exists] ***
+changed: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.2.7 | PATCH | Ensure access to the su command is restricted | remove users from group] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.2.7 | PATCH | Ensure access to the su command is restricted | Setting pam_wheel to use_uid] ***
+changed: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.3.1.1 | PATCH | Ensure latest version of pam is installed] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.3.1.2 | PATCH | Ensure latest version of authselect is installed | Patch] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.3.1.2 | AUDIT | Ensure latest version of authselect is installed | Patch] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.3.1.3 | PATCH | Ensure libpwquality is installed] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.3.2.1 | PATCH | Ensure active authselect profile includes pam modules | Create custom profiles] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.3.2.1 | AUDIT | Ensure active authselect profile includes pam modules | get profile features] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.3.2.1 | PATCH | Ensure active authselect profile includes pam modules | Add missing pam modules to config | pwquality] ***
+changed: [192.168.68.104] => (item=system)
+changed: [192.168.68.104] => (item=password)
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.3.2.1 | PATCH | Ensure active authselect profile includes pam modules | Backup and Add pam modules] ***
+changed: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.3.2.2 | AUDIT | Ensure pam_faillock module is enabled | Get current config authselect] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.3.2.2 | PATCH | Ensure pam_faillock module is enabled | Add feature if missing authselect] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.3.2.2 | AUDIT | Ensure pam_faillock module is enabled | not authselect] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.3.2.2 | PATCH | Ensure pam_faillock module is enabled | Add lines system-auth] ***
+skipping: [192.168.68.104] => (item={'regexp': 'auth\\s+required\\s+pam_faillock.so\\s+preauth', 'after': 'auth\\s+required\\s+pam_env.so', 'line': 'auth        required      pam_faillock.so preauth silent unlock_timeout=900'}) 
+skipping: [192.168.68.104] => (item={'regexp': 'auth\\s+required\\s+pam_faillock.so\\s+authfail', 'before': 'auth\\s+required\\s+pam_deny.so', 'line': 'auth        required      pam_faillock.so authfail silent unlock_timeout=900'}) 
+skipping: [192.168.68.104] => (item={'regexp': 'account\\s+required\\s+pam_faillock.so', 'before': 'account\\s+required\\s+pam_unix.so', 'line': 'account     required      pam_faillock.so'}) 
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.3.2.2 | AUDIT | Ensure pam_faillock module is enabled | Add lines password-auth] ***
+skipping: [192.168.68.104] => (item={'regexp': 'auth\\s+required\\s+pam_faillock.so\\s+preauth', 'after': 'auth\\s+required\\s+pam_env.so', 'line': 'auth        required      pam_faillock.so preauth silent unlock_timeout=900'}) 
+skipping: [192.168.68.104] => (item={'regexp': 'auth\\s+required\\s+pam_faillock.so\\s+authfail', 'before': 'auth\\s+required\\s+pam_deny.so', 'line': 'auth        required      pam_faillock.so authfail silent unlock_timeout=900'}) 
+skipping: [192.168.68.104] => (item={'regexp': 'account\\s+required\\s+pam_faillock.so', 'before': 'account\\s+required\\s+pam_unix.so', 'line': 'account     required      pam_faillock.so'}) 
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.3.2.3 | AUDIT | Ensure pam_pwquality module is enabled | Get current config] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.3.2.3 | PATCH | Ensure pam_pwquality module is enabled | Add feature if missing] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.3.2.4 | AUDIT | Ensure pam_pwhistory module is enabled | Get current config] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.3.2.4 | PATCH | Ensure pam_pwhistory module is enabled | enable feature] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.3.2.5 | AUDIT | Ensure pam_unix module is enabled] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.3.2.5 | PATCH | Ensure pam_unix module is enabled | system-auth] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.3.2.5 | PATCH | Ensure pam_unix module is enabled | password-auth] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.3.3.1.1 | PATCH | Ensure password failed attempts lockout is configured | faillock.conf] ***
+changed: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.3.3.1.1 | PATCH | Ensure password failed attempts lockout is configured | remove deny from pam files NOT AuthSelect] ***
+skipping: [192.168.68.104] => (item=password) 
+skipping: [192.168.68.104] => (item=system) 
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.3.3.1.1 | PATCH | Ensure password failed attempts lockout is configured | remove deny from AuthSelect config] ***
+ok: [192.168.68.104] => (item=password)
+ok: [192.168.68.104] => (item=system)
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.3.3.1.2 | PATCH | Ensure password unlock time is configured | faillock.conf] ***
+changed: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.3.3.1.2 | PATCH | Ensure password unlock time is configured | remove unlock from pam files NOT AuthSelect] ***
+skipping: [192.168.68.104] => (item=password) 
+skipping: [192.168.68.104] => (item=system) 
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.3.3.1.2 | PATCH | Ensure password unlock time is configured | remove unlock from pam files AuthSelect] ***
+ok: [192.168.68.104] => (item=password)
+ok: [192.168.68.104] => (item=system)
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.3.3.1.3 | PATCH | Ensure password failed attempts lockout includes root account | configure faillock.conf] ***
+changed: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.3.3.1.3 | PATCH | Ensure password failed attempts lockout includes root account | remove lockout from pam files NOT AuthSelect] ***
+skipping: [192.168.68.104] => (item=password) 
+skipping: [192.168.68.104] => (item=system) 
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.3.3.1.3 | PATCH | Ensure password failed attempts lockout includes root account | remove lockout from pam files AuthSelect] ***
+ok: [192.168.68.104] => (item=password)
+ok: [192.168.68.104] => (item=system)
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.3.3.2.1 | PATCH | Ensure password number of changed characters is configured | Remove difok from conf files except expected file] ***
+changed: [192.168.68.104] => (item=/etc/security/pwquality.conf)
+ok: [192.168.68.104] => (item=/etc/pam.d/system-auth)
+ok: [192.168.68.104] => (item=/etc/pam.d/password-auth)
+ok: [192.168.68.104] => (item=[])
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.3.3.2.1 | PATCH | Ensure password number of changed characters is configured | Ensure difok file exists] ***
+changed: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.3.3.2.1 | PATCH | Ensure password number of changed characters is configured | Remove difok from pam files Not AuthSelect] ***
+skipping: [192.168.68.104] => (item=password) 
+skipping: [192.168.68.104] => (item=system) 
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.3.3.2.1 | PATCH | Ensure password number of changed characters is configured | Remove difok from pam files AuthSelect] ***
+ok: [192.168.68.104] => (item=password)
+ok: [192.168.68.104] => (item=system)
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.3.3.2.2 | PATCH | Ensure minimum password length is configured | Remove minlen from conf files except expected file] ***
+changed: [192.168.68.104] => (item=/etc/security/pwquality.conf)
+ok: [192.168.68.104] => (item=/etc/pam.d/system-auth)
+ok: [192.168.68.104] => (item=/etc/pam.d/password-auth)
+ok: [192.168.68.104] => (item=[])
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.3.3.2.2 | PATCH | Ensure minimum password length is configured | Ensure minlen file exists] ***
+changed: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.3.3.2.2 | PATCH | Ensure minimum password length is configured | Remove minlen from pam files NOT AuthSelect] ***
+skipping: [192.168.68.104] => (item=password) 
+skipping: [192.168.68.104] => (item=system) 
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.3.3.2.2 | PATCH | Ensure minimum password length is configured | Remove minlen from pam files AuthSelect] ***
+ok: [192.168.68.104] => (item=password)
+ok: [192.168.68.104] => (item=system)
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.3.3.2.3 | PATCH | Ensure password complexity is configured | Remove pwd complex settings from conf files except expected file] ***
+changed: [192.168.68.104] => (item=/etc/security/pwquality.conf)
+ok: [192.168.68.104] => (item=/etc/pam.d/system-auth)
+ok: [192.168.68.104] => (item=/etc/pam.d/password-auth)
+ok: [192.168.68.104] => (item=[])
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.3.3.2.3 | PATCH | Ensure password complexity is configured | Ensure complexity file exists] ***
+changed: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.3.3.2.3 | PATCH | Ensure password complexity is configured | Remove complexity from pam files NOT AuthSelect] ***
+skipping: [192.168.68.104] => (item=password) 
+skipping: [192.168.68.104] => (item=system) 
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.3.3.2.3 | PATCH | Ensure password complexity is configured | Remove complexity from pam files AuthSelect] ***
+ok: [192.168.68.104] => (item=password)
+ok: [192.168.68.104] => (item=system)
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.3.3.2.4 | PATCH | Ensure password same consecutive characters is configured | Remove maxrepeat settings from conf files except expected file] ***
+changed: [192.168.68.104] => (item=/etc/security/pwquality.conf)
+ok: [192.168.68.104] => (item=/etc/pam.d/system-auth)
+ok: [192.168.68.104] => (item=/etc/pam.d/password-auth)
+ok: [192.168.68.104] => (item=[])
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.3.3.2.4 | PATCH | Ensure password same consecutive characters is configured | Ensure maxrepeat file exists] ***
+changed: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.3.3.2.4 | PATCH | Ensure password same consecutive characters is configured | Remove maxrepeat from pam files NOT AuthSelect] ***
+skipping: [192.168.68.104] => (item=password) 
+skipping: [192.168.68.104] => (item=system) 
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.3.3.2.4 | PATCH | Ensure password same consecutive characters is configured | Remove maxrepeat from pam files AuthSelect] ***
+ok: [192.168.68.104] => (item=password)
+ok: [192.168.68.104] => (item=system)
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.3.3.2.5 | PATCH | Ensure password maximum sequential characters is configured | Remove maxsequence settings from conf files except expected file] ***
+ok: [192.168.68.104] => (item=/etc/security/pwquality.conf)
+ok: [192.168.68.104] => (item=/etc/pam.d/system-auth)
+ok: [192.168.68.104] => (item=/etc/pam.d/password-auth)
+ok: [192.168.68.104] => (item=[])
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.3.3.2.5 | PATCH | Ensure password maximum sequential characters is configured | Ensure maxsequence file exists] ***
+changed: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.3.3.2.5 | PATCH | Ensure password maximum sequential characters is configured | Remove maxsequence from pam files NOT AuthSelect] ***
+skipping: [192.168.68.104] => (item=password) 
+skipping: [192.168.68.104] => (item=system) 
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.3.3.2.5 | PATCH | Ensure password maximum sequential characters is configured | Remove maxsequence from pam files AuthSelect] ***
+ok: [192.168.68.104] => (item=password)
+ok: [192.168.68.104] => (item=system)
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.3.3.2.6 | PATCH | Ensure password dictionary check is enabled | Remove dictcheck settings from conf files except expected file] ***
+changed: [192.168.68.104] => (item=/etc/security/pwquality.conf)
+ok: [192.168.68.104] => (item=/etc/pam.d/system-auth)
+ok: [192.168.68.104] => (item=/etc/pam.d/password-auth)
+ok: [192.168.68.104] => (item=[])
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.3.3.2.6 | PATCH | Ensure password dictionary check is enabled | Ensure dictcheck file exists] ***
+changed: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.3.3.2.6 | PATCH | Ensure password dictionary check is enabled | Remove dictcheck from pam files NOT AuthSelect] ***
+skipping: [192.168.68.104] => (item=password) 
+skipping: [192.168.68.104] => (item=system) 
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.3.3.2.6 | PATCH | Ensure password dictionary check is enabled | Remove dictcheck from pam files AuthSelect] ***
+ok: [192.168.68.104] => (item=password)
+ok: [192.168.68.104] => (item=system)
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.3.3.2.7 | PATCH | Ensure password quality is enforced for the root user] ***
+changed: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.3.3.3.1 | AUDIT | Ensure password history remember is configured | Check existing files] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.3.3.3.1 | PATCH | Ensure password number of changed characters is configured | Ensure remember is set pwhistory file] ***
+changed: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.3.3.3.1 | PATCH | Ensure password number of changed characters is configured | Remove remember from pam files NOT AuthSelect] ***
+skipping: [192.168.68.104] => (item=password) 
+skipping: [192.168.68.104] => (item=system) 
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.3.3.3.1 | PATCH | Ensure password number of changed characters is configured | Remove remember from pam files AuthSelect] ***
+ok: [192.168.68.104] => (item=password)
+ok: [192.168.68.104] => (item=system)
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.3.3.3.2 | PATCH | Ensure password history is enforced for the root user] ***
+changed: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.3.3.3.3 | AUDIT | Ensure pam_pwhistory includes use_authtok | Check existing files] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.3.3.3.3 | PATCH | Ensure pam_pwhistory includes use_authtok | Ensure use_authtok is set] ***
+skipping: [192.168.68.104] => (item=/etc/pam.d/password-auth) 
+skipping: [192.168.68.104] => (item=/etc/pam.d/system-auth) 
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : PATCH | Ensure pam_pwhistory includes use_authtok | add authtok to pam files AuthSelect] ***
+skipping: [192.168.68.104] => (item=password) 
+skipping: [192.168.68.104] => (item=system) 
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.3.3.4.1 | PATCH | Ensure pam_unix does not include nullok | capture state] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.3.3.4.1 | PATCH | Ensure pam_unix does not include nullok | Ensure nullok removed] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.3.3.4.1 | PATCH | Ensure password number of changed characters is configured | Remove nullok from pam files AuthSelect] ***
+ok: [192.168.68.104] => (item=password)
+ok: [192.168.68.104] => (item=system)
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.3.3.4.2 | AUDIT | Ensure pam_unix does not include remember | capture state] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.3.3.4.2 | PATCH | Ensure pam_unix does not include remember | Ensure remember removed] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.3.3.4.2 | PATCH | Ensure pam_unix does not include remember  | Remove remember from pam files AuthSelect] ***
+ok: [192.168.68.104] => (item=password)
+ok: [192.168.68.104] => (item=system)
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.3.3.4.3 | AUDIT | Ensure pam_unix includes a strong password hashing algorithm | capture state] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.3.3.4.3 | PATCH | Ensure pam_unix includes a strong password hashing algorithm | Ensure hash algorithm set] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.3.3.4.3 | PATCH | Ensure pam_unix includes a strong password hashing algorithm | Add hash algorithm to pam files AuthSelect] ***
+ok: [192.168.68.104] => (item=password)
+ok: [192.168.68.104] => (item=system)
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.3.3.4.4 | PATCH | Ensure pam_unix includes use_authtok | capture state] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.3.3.4.4 | PATCH | Ensure pam_unix includes use_authtok | pam_files] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.3.3.4.4 | PATCH | Ensure pam_unix includes use_authtok | Add use_authtok pam files AuthSelect] ***
+ok: [192.168.68.104] => (item=password)
+ok: [192.168.68.104] => (item=system)
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.4.1.1 | PATCH | Ensure password expiration is 365 days or less] ***
+changed: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.4.1.1 | AUDIT | Ensure password expiration is 365 days or less | Get existing users PASS_MAX_DAYS] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.4.1.1 | PATCH | Ensure password expiration is 365 days or less | Set existing users PASS_MAX_DAYS] ***
+skipping: [192.168.68.104] => (item=root) 
+skipping: [192.168.68.104] => (item=vboxuser) 
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.4.1.2 | PATCH | Ensure minimum password days is configured | set login.defs] ***
+changed: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.4.1.2 | AUDIT | Ensure minimum password days is configured | Get existing users PASS_MIN_DAYS] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.4.1.2 | PATCH | Ensure minimum password days is configured | Set existing users PASS_MIN_DAYS] ***
+skipping: [192.168.68.104] => (item=root) 
+skipping: [192.168.68.104] => (item=vboxuser) 
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.4.1.3 | PATCH | Ensure password expiration warning days is configured | set login.defs] ***
+changed: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.4.1.3 | AUDIT | Ensure password expiration warning days is configured | Get existing users WARN_DAYS] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.4.1.3 | PATCH | Ensure password expiration warning days is configured | Set existing users WARN_DAYS] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.4.1.4 | PATCH | Ensure strong password hashing algorithm is configured] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.4.1.5 | AUDIT | Ensure inactive password lock is configured | Check current settings] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.4.1.5 | PATCH | Ensure inactive password lock is configured | Set default inactive setting] ***
+changed: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.4.1.5 | AUDIT | Ensure inactive password lock is 30 days or less | Getting user list] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.4.1.5 | PATCH | Ensure inactive password lock is 30 days or less | Apply Inactive setting to existing accounts] ***
+skipping: [192.168.68.104] => (item=root) 
+changed: [192.168.68.104] => (item=vboxuser)
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.4.1.6 | AUDIT | Ensure all users last password change date is in the past | Get current date in Unix Time] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.4.1.6 | AUDIT | Ensure all users last password change date is in the past | Get list of users with last changed pw date in the future] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.4.1.6 | AUDIT | Ensure all users last password change date is in the past | Alert on accounts with pw change in the future] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.4.1.6 | AUDIT | Set fact for manual task warning.] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.4.1.6 | PATCH | Ensure all users last password change date is in the past | Fix accounts with pw change in the future] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.4.2.1 | PATCH | Ensure root is the only UID 0 account] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.4.2.2 | AUDIT | Ensure root is the only GID 0 account | Get members of gid 0] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.4.2.2 | PATCH | Ensure root is the only GID 0 account | Remove users not root from gid 0] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.4.2.3 | AUDIT | Ensure group root is the only GID 0 group | Get groups with gid 0] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.4.2.3 | AUDIT | Ensure group root is the only GID 0 group | Warning if others gid 0 groups] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.4.2.3 | AUDIT | Set fact for manual task warning.] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.4.2.4 | PATCH | Ensure root account access is controlled] ***
+ok: [192.168.68.104] => {
+    "msg": "This is set as an assert in tasks/main"
+}
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.4.2.5 | AUDIT | Ensure root PATH Integrity | Get root paths] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.4.2.5 | AUDIT | Ensure root PATH Integrity | Get root paths] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.4.2.5 | AUDIT | Ensure root PATH Integrity | Set fact] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.4.2.5 | AUDIT | Ensure root PATH Integrity | Check for presence of non-dirs] ***
+ok: [192.168.68.104] => (item=/root/.local/bin)
+ok: [192.168.68.104] => (item=/root/bin)
+ok: [192.168.68.104] => (item=/usr/local/sbin)
+ok: [192.168.68.104] => (item=/sbin)
+ok: [192.168.68.104] => (item=/bin)
+ok: [192.168.68.104] => (item=/usr/sbin)
+ok: [192.168.68.104] => (item=/usr/bin)
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.4.2.5 | AUDIT | Ensure root PATH Integrity | Create dirs for some paths that are not dirs] ***
+changed: [192.168.68.104] => (item={'changed': False, 'stat': {'exists': False}, 'invocation': {'module_args': {'path': '/root/.local/bin', 'follow': False, 'get_checksum': True, 'get_mime': True, 'get_attributes': True, 'checksum_algorithm': 'sha1'}}, 'failed': False, 'item': '/root/.local/bin', 'ansible_loop_var': 'item'})
+changed: [192.168.68.104] => (item={'changed': False, 'stat': {'exists': False}, 'invocation': {'module_args': {'path': '/root/bin', 'follow': False, 'get_checksum': True, 'get_mime': True, 'get_attributes': True, 'checksum_algorithm': 'sha1'}}, 'failed': False, 'item': '/root/bin', 'ansible_loop_var': 'item'})
+skipping: [192.168.68.104] => (item={'changed': False, 'stat': {'exists': True, 'path': '/usr/local/sbin', 'mode': '0755', 'isdir': True, 'ischr': False, 'isblk': False, 'isreg': False, 'isfifo': False, 'islnk': False, 'issock': False, 'uid': 0, 'gid': 0, 'size': 4096, 'inode': 268248, 'dev': 2049, 'nlink': 2, 'atime': 1729922950.0, 'mtime': 1729922950.0, 'ctime': 1776084999.3049054, 'wusr': True, 'rusr': True, 'xusr': True, 'wgrp': False, 'rgrp': True, 'xgrp': True, 'woth': False, 'roth': True, 'xoth': True, 'isuid': False, 'isgid': False, 'blocks': 8, 'block_size': 4096, 'device_type': 0, 'readable': True, 'writeable': True, 'executable': True, 'pw_name': 'root', 'gr_name': 'root', 'mimetype': 'inode/directory', 'charset': 'binary', 'version': '2490763158', 'attributes': ['extents'], 'attr_flags': 'e'}, 'invocation': {'module_args': {'path': '/usr/local/sbin', 'follow': False, 'get_checksum': True, 'get_mime': True, 'get_attributes': True, 'checksum_algorithm': 'sha1'}}, 'failed': False, 'item': '/usr/local/sbin', 'ansible_loop_var': 'item'}) 
+skipping: [192.168.68.104] => (item={'changed': False, 'stat': {'exists': True, 'path': '/sbin', 'mode': '0777', 'isdir': False, 'ischr': False, 'isblk': False, 'isreg': False, 'isfifo': False, 'islnk': True, 'issock': False, 'uid': 0, 'gid': 0, 'size': 8, 'inode': 19, 'dev': 2049, 'nlink': 1, 'atime': 1776084999.8419168, 'mtime': 1729922950.0, 'ctime': 1776084999.4419084, 'wusr': True, 'rusr': True, 'xusr': True, 'wgrp': True, 'rgrp': True, 'xgrp': True, 'woth': True, 'roth': True, 'xoth': True, 'isuid': False, 'isgid': False, 'blocks': 0, 'block_size': 4096, 'device_type': 0, 'readable': True, 'writeable': True, 'executable': True, 'lnk_source': '/usr/sbin', 'lnk_target': 'usr/sbin', 'pw_name': 'root', 'gr_name': 'root', 'mimetype': 'inode/symlink', 'charset': 'binary', 'version': None, 'attributes': [], 'attr_flags': ''}, 'invocation': {'module_args': {'path': '/sbin', 'follow': False, 'get_checksum': True, 'get_mime': True, 'get_attributes': True, 'checksum_algorithm': 'sha1'}}, 'failed': False, 'item': '/sbin', 'ansible_loop_var': 'item'}) 
+skipping: [192.168.68.104] => (item={'changed': False, 'stat': {'exists': True, 'path': '/bin', 'mode': '0777', 'isdir': False, 'ischr': False, 'isblk': False, 'isreg': False, 'isfifo': False, 'islnk': True, 'issock': False, 'uid': 0, 'gid': 0, 'size': 7, 'inode': 16, 'dev': 2049, 'nlink': 1, 'atime': 1776085001.1269436, 'mtime': 1729922950.0, 'ctime': 1776084999.4419084, 'wusr': True, 'rusr': True, 'xusr': True, 'wgrp': True, 'rgrp': True, 'xgrp': True, 'woth': True, 'roth': True, 'xoth': True, 'isuid': False, 'isgid': False, 'blocks': 0, 'block_size': 4096, 'device_type': 0, 'readable': True, 'writeable': True, 'executable': True, 'lnk_source': '/usr/bin', 'lnk_target': 'usr/bin', 'pw_name': 'root', 'gr_name': 'root', 'mimetype': 'inode/symlink', 'charset': 'binary', 'version': None, 'attributes': [], 'attr_flags': ''}, 'invocation': {'module_args': {'path': '/bin', 'follow': False, 'get_checksum': True, 'get_mime': True, 'get_attributes': True, 'checksum_algorithm': 'sha1'}}, 'failed': False, 'item': '/bin', 'ansible_loop_var': 'item'}) 
+skipping: [192.168.68.104] => (item={'changed': False, 'stat': {'exists': True, 'path': '/usr/sbin', 'mode': '0555', 'isdir': True, 'ischr': False, 'isblk': False, 'isreg': False, 'isfifo': False, 'islnk': False, 'issock': False, 'uid': 0, 'gid': 0, 'size': 20480, 'inode': 262148, 'dev': 2049, 'nlink': 2, 'atime': 1776088639.9733052, 'mtime': 1776088563.5058944, 'ctime': 1776088563.5058944, 'wusr': False, 'rusr': True, 'xusr': True, 'wgrp': False, 'rgrp': True, 'xgrp': True, 'woth': False, 'roth': True, 'xoth': True, 'isuid': False, 'isgid': False, 'blocks': 40, 'block_size': 4096, 'device_type': 0, 'readable': True, 'writeable': True, 'executable': True, 'pw_name': 'root', 'gr_name': 'root', 'mimetype': 'inode/directory', 'charset': 'binary', 'version': '4236494068', 'attributes': ['indexed', 'extents'], 'attr_flags': 'Ie'}, 'invocation': {'module_args': {'path': '/usr/sbin', 'follow': False, 'get_checksum': True, 'get_mime': True, 'get_attributes': True, 'checksum_algorithm': 'sha1'}}, 'failed': False, 'item': '/usr/sbin', 'ansible_loop_var': 'item'}) 
+skipping: [192.168.68.104] => (item={'changed': False, 'stat': {'exists': True, 'path': '/usr/bin', 'mode': '0555', 'isdir': True, 'ischr': False, 'isblk': False, 'isreg': False, 'isfifo': False, 'islnk': False, 'issock': False, 'uid': 0, 'gid': 0, 'size': 36864, 'inode': 262147, 'dev': 2049, 'nlink': 2, 'atime': 1776089227.9743857, 'mtime': 1776089198.5872598, 'ctime': 1776089198.5872598, 'wusr': False, 'rusr': True, 'xusr': True, 'wgrp': False, 'rgrp': True, 'xgrp': True, 'woth': False, 'roth': True, 'xoth': True, 'isuid': False, 'isgid': False, 'blocks': 80, 'block_size': 4096, 'device_type': 0, 'readable': True, 'writeable': True, 'executable': True, 'pw_name': 'root', 'gr_name': 'root', 'mimetype': 'inode/directory', 'charset': 'binary', 'version': '1181732814', 'attributes': ['indexed', 'extents'], 'attr_flags': 'Ie'}, 'invocation': {'module_args': {'path': '/usr/bin', 'follow': False, 'get_checksum': True, 'get_mime': True, 'get_attributes': True, 'checksum_algorithm': 'sha1'}}, 'failed': False, 'item': '/usr/bin', 'ansible_loop_var': 'item'}) 
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.4.2.5 | AUDIT | Ensure root PATH Integrity | Check for empty dirs] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.4.2.5 | AUDIT | Ensure root PATH Integrity | Check for trailing ':'] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.4.2.5 | AUDIT | Ensure root PATH Integrity | Check for owner and permissions] ***
+ok: [192.168.68.104] => (item=/root/.local/bin)
+ok: [192.168.68.104] => (item=/root/bin)
+ok: [192.168.68.104] => (item=/usr/local/sbin)
+ok: [192.168.68.104] => (item=/sbin)
+ok: [192.168.68.104] => (item=/bin)
+ok: [192.168.68.104] => (item=/usr/sbin)
+ok: [192.168.68.104] => (item=/usr/bin)
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.4.2.5 | AUDIT | Ensure root PATH Integrity | Set permissions] ***
+skipping: [192.168.68.104] => (item={'changed': False, 'stat': {'exists': True, 'path': '/root/.local/bin', 'mode': '0755', 'isdir': True, 'ischr': False, 'isblk': False, 'isreg': False, 'isfifo': False, 'islnk': False, 'issock': False, 'uid': 0, 'gid': 0, 'size': 4096, 'inode': 401125, 'dev': 2049, 'nlink': 2, 'atime': 1776090626.462227, 'mtime': 1776090626.462227, 'ctime': 1776090626.462227, 'wusr': True, 'rusr': True, 'xusr': True, 'wgrp': False, 'rgrp': True, 'xgrp': True, 'woth': False, 'roth': True, 'xoth': True, 'isuid': False, 'isgid': False, 'blocks': 8, 'block_size': 4096, 'device_type': 0, 'readable': True, 'writeable': True, 'executable': True, 'pw_name': 'root', 'gr_name': 'root', 'mimetype': 'inode/directory', 'charset': 'binary', 'version': '163318278', 'attributes': ['extents'], 'attr_flags': 'e'}, 'invocation': {'module_args': {'path': '/root/.local/bin', 'follow': False, 'get_checksum': True, 'get_mime': True, 'get_attributes': True, 'checksum_algorithm': 'sha1'}}, 'failed': False, 'item': '/root/.local/bin', 'ansible_loop_var': 'item'}) 
+skipping: [192.168.68.104] => (item={'changed': False, 'stat': {'exists': True, 'path': '/root/bin', 'mode': '0755', 'isdir': True, 'ischr': False, 'isblk': False, 'isreg': False, 'isfifo': False, 'islnk': False, 'issock': False, 'uid': 0, 'gid': 0, 'size': 4096, 'inode': 401129, 'dev': 2049, 'nlink': 2, 'atime': 1776090627.4762325, 'mtime': 1776090627.4762325, 'ctime': 1776090627.4762325, 'wusr': True, 'rusr': True, 'xusr': True, 'wgrp': False, 'rgrp': True, 'xgrp': True, 'woth': False, 'roth': True, 'xoth': True, 'isuid': False, 'isgid': False, 'blocks': 8, 'block_size': 4096, 'device_type': 0, 'readable': True, 'writeable': True, 'executable': True, 'pw_name': 'root', 'gr_name': 'root', 'mimetype': 'inode/directory', 'charset': 'binary', 'version': '1027417285', 'attributes': ['extents'], 'attr_flags': 'e'}, 'invocation': {'module_args': {'path': '/root/bin', 'follow': False, 'get_checksum': True, 'get_mime': True, 'get_attributes': True, 'checksum_algorithm': 'sha1'}}, 'failed': False, 'item': '/root/bin', 'ansible_loop_var': 'item'}) 
+skipping: [192.168.68.104] => (item={'changed': False, 'stat': {'exists': True, 'path': '/usr/local/sbin', 'mode': '0755', 'isdir': True, 'ischr': False, 'isblk': False, 'isreg': False, 'isfifo': False, 'islnk': False, 'issock': False, 'uid': 0, 'gid': 0, 'size': 4096, 'inode': 268248, 'dev': 2049, 'nlink': 2, 'atime': 1729922950.0, 'mtime': 1729922950.0, 'ctime': 1776084999.3049054, 'wusr': True, 'rusr': True, 'xusr': True, 'wgrp': False, 'rgrp': True, 'xgrp': True, 'woth': False, 'roth': True, 'xoth': True, 'isuid': False, 'isgid': False, 'blocks': 8, 'block_size': 4096, 'device_type': 0, 'readable': True, 'writeable': True, 'executable': True, 'pw_name': 'root', 'gr_name': 'root', 'mimetype': 'inode/directory', 'charset': 'binary', 'version': '2490763158', 'attributes': ['extents'], 'attr_flags': 'e'}, 'invocation': {'module_args': {'path': '/usr/local/sbin', 'follow': False, 'get_checksum': True, 'get_mime': True, 'get_attributes': True, 'checksum_algorithm': 'sha1'}}, 'failed': False, 'item': '/usr/local/sbin', 'ansible_loop_var': 'item'}) 
+skipping: [192.168.68.104] => (item={'changed': False, 'stat': {'exists': True, 'path': '/sbin', 'mode': '0777', 'isdir': False, 'ischr': False, 'isblk': False, 'isreg': False, 'isfifo': False, 'islnk': True, 'issock': False, 'uid': 0, 'gid': 0, 'size': 8, 'inode': 19, 'dev': 2049, 'nlink': 1, 'atime': 1776084999.8419168, 'mtime': 1729922950.0, 'ctime': 1776084999.4419084, 'wusr': True, 'rusr': True, 'xusr': True, 'wgrp': True, 'rgrp': True, 'xgrp': True, 'woth': True, 'roth': True, 'xoth': True, 'isuid': False, 'isgid': False, 'blocks': 0, 'block_size': 4096, 'device_type': 0, 'readable': True, 'writeable': True, 'executable': True, 'lnk_source': '/usr/sbin', 'lnk_target': 'usr/sbin', 'pw_name': 'root', 'gr_name': 'root', 'mimetype': 'inode/symlink', 'charset': 'binary', 'version': None, 'attributes': [], 'attr_flags': ''}, 'invocation': {'module_args': {'path': '/sbin', 'follow': False, 'get_checksum': True, 'get_mime': True, 'get_attributes': True, 'checksum_algorithm': 'sha1'}}, 'failed': False, 'item': '/sbin', 'ansible_loop_var': 'item'}) 
+skipping: [192.168.68.104] => (item={'changed': False, 'stat': {'exists': True, 'path': '/bin', 'mode': '0777', 'isdir': False, 'ischr': False, 'isblk': False, 'isreg': False, 'isfifo': False, 'islnk': True, 'issock': False, 'uid': 0, 'gid': 0, 'size': 7, 'inode': 16, 'dev': 2049, 'nlink': 1, 'atime': 1776085001.1269436, 'mtime': 1729922950.0, 'ctime': 1776084999.4419084, 'wusr': True, 'rusr': True, 'xusr': True, 'wgrp': True, 'rgrp': True, 'xgrp': True, 'woth': True, 'roth': True, 'xoth': True, 'isuid': False, 'isgid': False, 'blocks': 0, 'block_size': 4096, 'device_type': 0, 'readable': True, 'writeable': True, 'executable': True, 'lnk_source': '/usr/bin', 'lnk_target': 'usr/bin', 'pw_name': 'root', 'gr_name': 'root', 'mimetype': 'inode/symlink', 'charset': 'binary', 'version': None, 'attributes': [], 'attr_flags': ''}, 'invocation': {'module_args': {'path': '/bin', 'follow': False, 'get_checksum': True, 'get_mime': True, 'get_attributes': True, 'checksum_algorithm': 'sha1'}}, 'failed': False, 'item': '/bin', 'ansible_loop_var': 'item'}) 
+skipping: [192.168.68.104] => (item={'changed': False, 'stat': {'exists': True, 'path': '/usr/sbin', 'mode': '0555', 'isdir': True, 'ischr': False, 'isblk': False, 'isreg': False, 'isfifo': False, 'islnk': False, 'issock': False, 'uid': 0, 'gid': 0, 'size': 20480, 'inode': 262148, 'dev': 2049, 'nlink': 2, 'atime': 1776088639.9733052, 'mtime': 1776088563.5058944, 'ctime': 1776088563.5058944, 'wusr': False, 'rusr': True, 'xusr': True, 'wgrp': False, 'rgrp': True, 'xgrp': True, 'woth': False, 'roth': True, 'xoth': True, 'isuid': False, 'isgid': False, 'blocks': 40, 'block_size': 4096, 'device_type': 0, 'readable': True, 'writeable': True, 'executable': True, 'pw_name': 'root', 'gr_name': 'root', 'mimetype': 'inode/directory', 'charset': 'binary', 'version': '4236494068', 'attributes': ['indexed', 'extents'], 'attr_flags': 'Ie'}, 'invocation': {'module_args': {'path': '/usr/sbin', 'follow': False, 'get_checksum': True, 'get_mime': True, 'get_attributes': True, 'checksum_algorithm': 'sha1'}}, 'failed': False, 'item': '/usr/sbin', 'ansible_loop_var': 'item'}) 
+skipping: [192.168.68.104] => (item={'changed': False, 'stat': {'exists': True, 'path': '/usr/bin', 'mode': '0555', 'isdir': True, 'ischr': False, 'isblk': False, 'isreg': False, 'isfifo': False, 'islnk': False, 'issock': False, 'uid': 0, 'gid': 0, 'size': 36864, 'inode': 262147, 'dev': 2049, 'nlink': 2, 'atime': 1776089227.9743857, 'mtime': 1776089198.5872598, 'ctime': 1776089198.5872598, 'wusr': False, 'rusr': True, 'xusr': True, 'wgrp': False, 'rgrp': True, 'xgrp': True, 'woth': False, 'roth': True, 'xoth': True, 'isuid': False, 'isgid': False, 'blocks': 80, 'block_size': 4096, 'device_type': 0, 'readable': True, 'writeable': True, 'executable': True, 'pw_name': 'root', 'gr_name': 'root', 'mimetype': 'inode/directory', 'charset': 'binary', 'version': '1181732814', 'attributes': ['indexed', 'extents'], 'attr_flags': 'Ie'}, 'invocation': {'module_args': {'path': '/usr/bin', 'follow': False, 'get_checksum': True, 'get_mime': True, 'get_attributes': True, 'checksum_algorithm': 'sha1'}}, 'failed': False, 'item': '/usr/bin', 'ansible_loop_var': 'item'}) 
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.4.2.6 | PATCH | Ensure root user umask is configured] ***
+changed: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.4.2.7 | PATCH | Ensure system accounts do not have a valid login shell] ***
+skipping: [192.168.68.104] => (item=root) 
+changed: [192.168.68.104] => (item=bin)
+changed: [192.168.68.104] => (item=daemon)
+changed: [192.168.68.104] => (item=adm)
+changed: [192.168.68.104] => (item=lp)
+changed: [192.168.68.104] => (item=sync)
+changed: [192.168.68.104] => (item=shutdown)
+changed: [192.168.68.104] => (item=halt)
+changed: [192.168.68.104] => (item=mail)
+changed: [192.168.68.104] => (item=operator)
+changed: [192.168.68.104] => (item=games)
+changed: [192.168.68.104] => (item=ftp)
+changed: [192.168.68.104] => (item=nobody)
+changed: [192.168.68.104] => (item=systemd-coredump)
+changed: [192.168.68.104] => (item=dbus)
+changed: [192.168.68.104] => (item=polkitd)
+changed: [192.168.68.104] => (item=rtkit)
+changed: [192.168.68.104] => (item=pipewire)
+changed: [192.168.68.104] => (item=sssd)
+changed: [192.168.68.104] => (item=geoclue)
+ok: [192.168.68.104] => (item=tss)
+ok: [192.168.68.104] => (item=setroubleshoot)
+ok: [192.168.68.104] => (item=libstoragemgmt)
+changed: [192.168.68.104] => (item=stapunpriv)
+ok: [192.168.68.104] => (item=flatpak)
+changed: [192.168.68.104] => (item=pesign)
+ok: [192.168.68.104] => (item=sshd)
+changed: [192.168.68.104] => (item=chrony)
+changed: [192.168.68.104] => (item=tcpdump)
+skipping: [192.168.68.104] => (item=vboxuser) 
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.4.2.8 | PATCH | Ensure accounts without a valid login shell are locked | Lock accounts] ***
+skipping: [192.168.68.104] => (item=root) 
+changed: [192.168.68.104] => (item=bin)
+changed: [192.168.68.104] => (item=daemon)
+changed: [192.168.68.104] => (item=adm)
+changed: [192.168.68.104] => (item=lp)
+changed: [192.168.68.104] => (item=sync)
+changed: [192.168.68.104] => (item=shutdown)
+changed: [192.168.68.104] => (item=halt)
+changed: [192.168.68.104] => (item=mail)
+changed: [192.168.68.104] => (item=operator)
+changed: [192.168.68.104] => (item=games)
+changed: [192.168.68.104] => (item=ftp)
+changed: [192.168.68.104] => (item=nobody)
+ok: [192.168.68.104] => (item=systemd-coredump)
+ok: [192.168.68.104] => (item=dbus)
+ok: [192.168.68.104] => (item=polkitd)
+ok: [192.168.68.104] => (item=rtkit)
+ok: [192.168.68.104] => (item=pipewire)
+ok: [192.168.68.104] => (item=sssd)
+ok: [192.168.68.104] => (item=geoclue)
+ok: [192.168.68.104] => (item=tss)
+ok: [192.168.68.104] => (item=setroubleshoot)
+ok: [192.168.68.104] => (item=libstoragemgmt)
+ok: [192.168.68.104] => (item=stapunpriv)
+ok: [192.168.68.104] => (item=flatpak)
+ok: [192.168.68.104] => (item=pesign)
+ok: [192.168.68.104] => (item=sshd)
+ok: [192.168.68.104] => (item=chrony)
+ok: [192.168.68.104] => (item=tcpdump)
+skipping: [192.168.68.104] => (item=vboxuser) 
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.4.3.1 | PATCH | Ensure nologin is not listed in /etc/shells] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.4.3.2 | PATCH | Ensure default user shell timeout is configured] ***
+changed: [192.168.68.104] => (item={'path': '/etc/profile.d/tmout.sh', 'state': 'present'})
+ok: [192.168.68.104] => (item={'path': '/etc/profile', 'state': 'absent'})
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 5.4.3.3 | PATCH | Ensure default user umask is configured] ***
+ok: [192.168.68.104] => (item={'path': '/etc/profile', 'line': 'umask'})
+changed: [192.168.68.104] => (item={'path': '/etc/login.defs', 'line': 'UMASK'})
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 6.1.1 | PATCH | Ensure AIDE is installed] ***
+changed: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 6.1.1 | PATCH | Ensure AIDE is installed | Recapture packages] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 6.1.1 | AUDIT | Ensure AIDE is installed | Check file exists] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 6.1.1 | AUDIT | Ensure AIDE is installed | Check current db file age] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 6.1.1 | PATCH | Ensure AIDE is installed | Build AIDE DB] ***
+changed: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 6.1.1 | PATCH | Ensure AIDE is installed | Build AIDE DB | Wait for file before continuing] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 6.1.1 | PATCH | Ensure AIDE is installed | Build AIDE DB |copy AIDE DB] ***
+changed: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 6.1.2 | PATCH | Ensure filesystem integrity is regularly checked] ***
+changed: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 6.1.2 | PATCH | Ensure filesystem integrity is regularly checked | aide service] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 6.1.2 | PATCH | Ensure filesystem integrity is regularly checked | aide service] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 6.1.3 | PATCH | Ensure cryptographic mechanisms are used to protect the integrity of audit tools] ***
+changed: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 6.2.1.1 | PATCH | Ensure journald service is enabled and active] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 6.2.1.2 | PATCH | Ensure journald log file access is configured | Default file permissions] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 6.2.1.2 | AUDIT | Ensure journald log file access is configured | Check for override file] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 6.2.1.2 | AUDIT | Ensure journald log file access is configured | If override file check for journal] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 6.2.1.2 | AUDIT | Ensure journald log file access is configured | Warning if override found] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 6.2.1.2 | AUDIT | Set fact for manual task warning.] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 6.2.1.3 | PATCH | Ensure journald log file rotation is configured | Add file] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 6.2.1.3 | PATCH | Ensure journald log file rotation is configured | comment out current entries] ***
+skipping: [192.168.68.104] => (item=^(\s*SystemMaxUse\s*=.*)) 
+skipping: [192.168.68.104] => (item=^(\s*SystemKeepFree\s*=.*)) 
+skipping: [192.168.68.104] => (item=^(\s*RuntimeMaxUse\s*=)) 
+skipping: [192.168.68.104] => (item=^(\s*RuntimeKeepFree\s*=.*)) 
+skipping: [192.168.68.104] => (item=^(\s*MaxFileSec\s*=.*)) 
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 6.2.1.4 | PATCH | Ensure only one logging system is in use | when rsyslog] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 6.2.1.4 | PATCH | Ensure only one logging system is in use | when journald] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 6.2.2.1.1 | PATCH | Ensure systemd-journal-remote is installed] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 6.2.2.1.2 | PATCH | Ensure systemd-journal-upload authentication is configured] ***
+skipping: [192.168.68.104] => (item={'regexp': 'URL=', 'line': 'URL=192.168.50.42'}) 
+skipping: [192.168.68.104] => (item={'regexp': 'ServerKeyFile=', 'line': 'ServerKeyFile=/etc/ssl/private/journal-upload.pem'}) 
+skipping: [192.168.68.104] => (item={'regexp': 'ServerCertificateFile=', 'line': 'ServerCertificateFile=/etc/ssl/certs/journal-upload.pem'}) 
+skipping: [192.168.68.104] => (item={'regexp': 'TrustedCertificateFile=', 'line': 'TrustedCertificateFile=/etc/ssl/ca/trusted.pem'}) 
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 6.2.2.1.3 | PATCH | Ensure systemd-journal-upload is enabled and active] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 6.2.2.1.4 | PATCH | Ensure systemd-journal-remote service is not in use] ***
+skipping: [192.168.68.104] => (item=systemd-journal-remote.socket) 
+skipping: [192.168.68.104] => (item=systemd-journal-remote.service) 
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 6.2.2.2 | PATCH | Ensure journald ForwardToSyslog is disabled | Add file] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 6.2.2.2 | PATCH | Ensure journald ForwardToSyslog is disabled | comment out current entries] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 6.2.2.3 | PATCH | Ensure journald Compress is configured | Add file] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 6.2.2.3 | PATCH | Ensure journald Compress is configured | comment out current entries] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 6.2.2.4 | PATCH | Ensure journald Storage is configured | Add file] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 6.2.2.4 | PATCH | Ensure journald Storage is configured | comment out current entries] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 6.2.3.1 | PATCH | Ensure rsyslog installed] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 6.2.3.2 | PATCH | Ensure rsyslog Service is enabled and active] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 6.2.3.3 | PATCH | Ensure journald is configured to send logs to rsyslog] ***
+changed: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 6.2.3.4 | PATCH | Ensure rsyslog log file creation mode is configured] ***
+changed: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 6.2.3.5 | AUDIT | Ensure logging is configured | rsyslog current config message out] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 6.2.3.5 | AUDIT | Ensure logging is configured | rsyslog current config message out] ***
+ok: [192.168.68.104] => {
+    "msg": [
+        "These are the current logging configurations for rsyslog, please review:",
+        [
+            "global(workDirectory=\"/var/lib/rsyslog\")",
+            "module(load=\"builtin:omfile\" Template=\"RSYSLOG_TraditionalFileFormat\")",
+            "module(load=\"imuxsock\" \t  # provides support for local system logging (e.g. via logger command)",
+            "       SysSock.Use=\"off\") # Turn off message reception via local log socket; ",
+            "\t\t\t  # local messages are retrieved through imjournal now.",
+            "module(load=\"imjournal\" \t    # provides access to the systemd journal",
+            "       UsePid=\"system\" # PID nummber is retrieved as the ID of the process the journal entry originates from",
+            "       FileCreateMode=\"0644\" # Set the access permissions for the state file",
+            "       StateFile=\"imjournal.state\") # File to store the position in the journal",
+            "include(file=\"/etc/rsyslog.d/*.conf\" mode=\"optional\")",
+            "*.info;mail.none;authpriv.none;cron.none                /var/log/messages",
+            "authpriv.*                                              /var/log/secure",
+            "mail.*                                                  -/var/log/maillog",
+            "cron.*                                                  /var/log/cron",
+            "*.emerg                                                 :omusrmsg:*",
+            "uucp,news.crit                                          /var/log/spooler",
+            "local7.*                                                /var/log/boot.log",
+            "$FileCreateMode 0640"
+        ]
+    ]
+}
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 6.2.3.5 | PATCH | Ensure logging is configured | mail.* log setting] ***
+changed: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 6.2.3.5 | PATCH | Ensure logging is configured | news.crit log setting] ***
+changed: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 6.2.3.5 | PATCH | Ensure logging is configured | Misc. log setting] ***
+changed: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 6.2.3.5 | PATCH | Ensure logging is configured | Local log settings] ***
+changed: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 6.2.3.5 | PATCH | Ensure logging is configured | Auth Settings] ***
+changed: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 6.2.3.5 | PATCH | Ensure logging is configured | Cron Settings] ***
+changed: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 6.2.3.6 | PATCH | Ensure rsyslog is configured to send logs to a remote log host] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 6.2.3.7 | PATCH | Ensure rsyslog is not configured to receive logs from a remote client. | When not log host] ***
+ok: [192.168.68.104] => (item=^(\$ModLoad imtcp))
+ok: [192.168.68.104] => (item=^(\$InputTCPServerRun))
+ok: [192.168.68.104] => (item=^(module\(load="imtcp"\)))
+ok: [192.168.68.104] => (item=^(input\(type="imtcp"))
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 6.2.3.7 | PATCH | Ensure rsyslog is not configured to receive logs from a remote clients. | When log host] ***
+skipping: [192.168.68.104] => (item=ModLoad imtcp) 
+skipping: [192.168.68.104] => (item=InputTCPServerRun) 
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 6.2.3.8 | PATCH | Ensure rsyslog logrotate is configured | installed] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 6.2.3.8 | PATCH | Ensure rsyslog logrotate is configured | scheduled] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 6.2.3.8 | PATCH | Ensure logrotate is configured | set rsyslog conf] ***
+changed: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 6.2.4.1 | AUDIT | Ensure access to all logfiles has been configured | find log files] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 6.2.4.1 | PATCH | Ensure access to all logfiles has been configured | change permissions SSSD min 660] ***
+skipping: [192.168.68.104] => (item=/var/log/dnf.librepo.log) 
+skipping: [192.168.68.104] => (item=/var/log/spooler) 
+skipping: [192.168.68.104] => (item=/var/log/sudo.log) 
+skipping: [192.168.68.104] => (item=/var/log/boot.log) 
+skipping: [192.168.68.104] => (item=/var/log/tuned/tuned.log) 
+skipping: [192.168.68.104] => (item=/var/log/cron) 
+skipping: [192.168.68.104] => (item=/var/log/aide/aide.log) 
+skipping: [192.168.68.104] => (item=/var/log/messages) 
+skipping: [192.168.68.104] => (item=/var/log/dnf.rpm.log) 
+skipping: [192.168.68.104] => (item=/var/log/secure) 
+skipping: [192.168.68.104] => (item=/var/log/anaconda/dnf.librepo.log) 
+skipping: [192.168.68.104] => (item=/var/log/anaconda/ks-script-qjrplxge.log) 
+skipping: [192.168.68.104] => (item=/var/log/anaconda/lvm.log) 
+skipping: [192.168.68.104] => (item=/var/log/anaconda/anaconda.log) 
+skipping: [192.168.68.104] => (item=/var/log/anaconda/syslog) 
+skipping: [192.168.68.104] => (item=/var/log/anaconda/storage.log) 
+skipping: [192.168.68.104] => (item=/var/log/anaconda/ks-script-i9b_ba7d.log) 
+skipping: [192.168.68.104] => (item=/var/log/anaconda/journal.log) 
+skipping: [192.168.68.104] => (item=/var/log/anaconda/hawkey.log) 
+skipping: [192.168.68.104] => (item=/var/log/anaconda/dbus.log) 
+skipping: [192.168.68.104] => (item=/var/log/anaconda/lorax-packages.log) 
+skipping: [192.168.68.104] => (item=/var/log/anaconda/ks-script-3ivysxze.log) 
+skipping: [192.168.68.104] => (item=/var/log/anaconda/program.log) 
+skipping: [192.168.68.104] => (item=/var/log/anaconda/packaging.log) 
+skipping: [192.168.68.104] => (item=/var/log/btmp) 
+skipping: [192.168.68.104] => (item=/var/log/firewalld) 
+skipping: [192.168.68.104] => (item=/var/log/hawkey.log) 
+skipping: [192.168.68.104] => (item=/var/log/dnf.log) 
+skipping: [192.168.68.104] => (item=/var/log/maillog) 
+skipping: [192.168.68.104] => (item=/var/log/audit/audit.log) 
+skipping: [192.168.68.104] => (item=/var/log/lastlog) 
+skipping: [192.168.68.104] => (item=/var/log/tallylog) 
+skipping: [192.168.68.104] => (item=/var/log/vboxpostinstall.log) 
+skipping: [192.168.68.104] => (item=/var/log/wtmp) 
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 6.2.4.1 | PATCH | Ensure access to all logfiles has been configured | change permissions tmp min 664] ***
+skipping: [192.168.68.104] => (item=/var/log/dnf.librepo.log) 
+skipping: [192.168.68.104] => (item=/var/log/spooler) 
+skipping: [192.168.68.104] => (item=/var/log/sudo.log) 
+skipping: [192.168.68.104] => (item=/var/log/boot.log) 
+skipping: [192.168.68.104] => (item=/var/log/tuned/tuned.log) 
+skipping: [192.168.68.104] => (item=/var/log/cron) 
+skipping: [192.168.68.104] => (item=/var/log/aide/aide.log) 
+skipping: [192.168.68.104] => (item=/var/log/messages) 
+skipping: [192.168.68.104] => (item=/var/log/dnf.rpm.log) 
+skipping: [192.168.68.104] => (item=/var/log/secure) 
+skipping: [192.168.68.104] => (item=/var/log/anaconda/dnf.librepo.log) 
+skipping: [192.168.68.104] => (item=/var/log/anaconda/ks-script-qjrplxge.log) 
+skipping: [192.168.68.104] => (item=/var/log/anaconda/lvm.log) 
+skipping: [192.168.68.104] => (item=/var/log/anaconda/anaconda.log) 
+skipping: [192.168.68.104] => (item=/var/log/anaconda/syslog) 
+skipping: [192.168.68.104] => (item=/var/log/anaconda/storage.log) 
+skipping: [192.168.68.104] => (item=/var/log/anaconda/ks-script-i9b_ba7d.log) 
+skipping: [192.168.68.104] => (item=/var/log/anaconda/journal.log) 
+skipping: [192.168.68.104] => (item=/var/log/anaconda/hawkey.log) 
+skipping: [192.168.68.104] => (item=/var/log/anaconda/dbus.log) 
+skipping: [192.168.68.104] => (item=/var/log/anaconda/lorax-packages.log) 
+skipping: [192.168.68.104] => (item=/var/log/anaconda/ks-script-3ivysxze.log) 
+skipping: [192.168.68.104] => (item=/var/log/anaconda/program.log) 
+skipping: [192.168.68.104] => (item=/var/log/anaconda/packaging.log) 
+ok: [192.168.68.104] => (item=/var/log/btmp)
+skipping: [192.168.68.104] => (item=/var/log/firewalld) 
+skipping: [192.168.68.104] => (item=/var/log/hawkey.log) 
+skipping: [192.168.68.104] => (item=/var/log/dnf.log) 
+skipping: [192.168.68.104] => (item=/var/log/maillog) 
+skipping: [192.168.68.104] => (item=/var/log/audit/audit.log) 
+ok: [192.168.68.104] => (item=/var/log/lastlog)
+skipping: [192.168.68.104] => (item=/var/log/tallylog) 
+skipping: [192.168.68.104] => (item=/var/log/vboxpostinstall.log) 
+ok: [192.168.68.104] => (item=/var/log/wtmp)
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 6.2.4.1 | PATCH | Ensure access to all logfiles has been configured | change permissions else all 640] ***
+changed: [192.168.68.104] => (item=/var/log/dnf.librepo.log)
+ok: [192.168.68.104] => (item=/var/log/spooler)
+ok: [192.168.68.104] => (item=/var/log/sudo.log)
+ok: [192.168.68.104] => (item=/var/log/boot.log)
+changed: [192.168.68.104] => (item=/var/log/tuned/tuned.log)
+ok: [192.168.68.104] => (item=/var/log/cron)
+ok: [192.168.68.104] => (item=/var/log/aide/aide.log)
+ok: [192.168.68.104] => (item=/var/log/messages)
+changed: [192.168.68.104] => (item=/var/log/dnf.rpm.log)
+ok: [192.168.68.104] => (item=/var/log/secure)
+ok: [192.168.68.104] => (item=/var/log/anaconda/dnf.librepo.log)
+ok: [192.168.68.104] => (item=/var/log/anaconda/ks-script-qjrplxge.log)
+ok: [192.168.68.104] => (item=/var/log/anaconda/lvm.log)
+ok: [192.168.68.104] => (item=/var/log/anaconda/anaconda.log)
+ok: [192.168.68.104] => (item=/var/log/anaconda/syslog)
+ok: [192.168.68.104] => (item=/var/log/anaconda/storage.log)
+ok: [192.168.68.104] => (item=/var/log/anaconda/ks-script-i9b_ba7d.log)
+ok: [192.168.68.104] => (item=/var/log/anaconda/journal.log)
+ok: [192.168.68.104] => (item=/var/log/anaconda/hawkey.log)
+ok: [192.168.68.104] => (item=/var/log/anaconda/dbus.log)
+changed: [192.168.68.104] => (item=/var/log/anaconda/lorax-packages.log)
+ok: [192.168.68.104] => (item=/var/log/anaconda/ks-script-3ivysxze.log)
+ok: [192.168.68.104] => (item=/var/log/anaconda/program.log)
+ok: [192.168.68.104] => (item=/var/log/anaconda/packaging.log)
+skipping: [192.168.68.104] => (item=/var/log/btmp) 
+ok: [192.168.68.104] => (item=/var/log/firewalld)
+changed: [192.168.68.104] => (item=/var/log/hawkey.log)
+changed: [192.168.68.104] => (item=/var/log/dnf.log)
+ok: [192.168.68.104] => (item=/var/log/maillog)
+ok: [192.168.68.104] => (item=/var/log/audit/audit.log)
+skipping: [192.168.68.104] => (item=/var/log/lastlog) 
+ok: [192.168.68.104] => (item=/var/log/tallylog)
+changed: [192.168.68.104] => (item=/var/log/vboxpostinstall.log)
+skipping: [192.168.68.104] => (item=/var/log/wtmp) 
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 6.3.1.1 | PATCH | Ensure auditd is installed | Install auditd packages] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 6.3.1.1 | PATCH | Ensure auditd is installed | Install auditd-lib packages] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 6.3.1.2 | PATCH | Ensure auditing for processes that start prior to auditd is enabled | Grubby existence of current value] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 6.3.1.2 | PATCH | Ensure auditing for processes that start prior to auditd is enabled | Grubby update, if needed] ***
+changed: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 6.3.1.3 | AUDIT | Ensure audit_backlog_limit is sufficient | Grubby existence of current value] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 6.3.1.3 | AUDIT | Check to see if limits are set] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 6.3.1.3 | AUDIT | Check to see if any limits are too low] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 6.3.1.3 | AUDIT | Ensure audit_backlog_limit is sufficient | Grubby update applied] ***
+changed: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 6.3.1.4 | PATCH | Ensure auditd service is enabled and active] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 6.3.2.1 | PATCH | Ensure audit log storage size is configured] ***
+changed: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 6.3.2.2 | PATCH | Ensure audit logs are not automatically deleted] ***
+changed: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 6.3.2.3 | PATCH | Ensure system is disabled when audit logs are full] ***
+changed: [192.168.68.104] => (item={'regexp': '^disk_full_action', 'line': 'disk_full_action = halt'})
+changed: [192.168.68.104] => (item={'regexp': '^disk_error_action', 'line': 'disk_error_action = syslog'})
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 6.3.2.4 | PATCH | Ensure system warns when audit logs are low on space] ***
+changed: [192.168.68.104] => (item={'regexp': '^space_left_action', 'line': 'space_left_action = email'})
+changed: [192.168.68.104] => (item={'regexp': '^admin_space_left_action', 'line': 'admin_space_left_action = halt'})
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : PATCH | Configure other keys for auditd.conf] ***
+skipping: [192.168.68.104] => (item=admin_space_left) 
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 6.3.3.1 | PATCH | Ensure changes to system administration scope (sudoers) is collected] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 6.3.3.2 | PATCH | Ensure actions as another user are always logged] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 6.3.3.3 | PATCH | Ensure events that modify the sudo log file are collected] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 6.3.3.4 | PATCH | Ensure events that modify date and time information are collected] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 6.3.3.5 | PATCH | Ensure events that modify the system's network environment are collected] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 6.3.3.6 | PATCH | Ensure use of privileged commands is collected] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 6.3.3.6 | PATCH | Ensure use of privileged commands is collected] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 6.3.3.7 | PATCH | Ensure unsuccessful file access attempts are collected] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 6.3.3.8 | PATCH | Ensure events that modify user/group information are collected] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 6.3.3.9 | PATCH | Ensure discretionary access control permission modification events are collected] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 6.3.3.10 | PATCH | Ensure successful file system mounts are collected] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 6.3.3.11 | PATCH | Ensure session initiation information is collected] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 6.3.3.12 | PATCH | Ensure login and logout events are collected] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 6.3.3.13 | PATCH | Ensure file deletion events by users are collected] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 6.3.3.14 | PATCH | Ensure events that modify the system's Mandatory Access Controls are collected] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 6.3.3.15 | PATCH | Ensure successful and unsuccessful attempts to use the chcon command are recorded] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 6.3.3.16 | PATCH | Ensure successful and unsuccessful attempts to use the setfacl command are recorded] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 6.3.3.17 | PATCH | Ensure successful and unsuccessful attempts to use the chacl command are recorded] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 6.3.3.18 | PATCH | Ensure successful and unsuccessful attempts to use the usermod command are recorded] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 6.3.3.19 | PATCH | Ensure kernel module loading and unloading and modification is collected] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 6.3.3.20 | PATCH | Ensure the audit configuration is immutable] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 6.3.3.21 | AUDIT | Ensure the running and on disk configuration is the same] ***
+ok: [192.168.68.104] => {
+    "msg": [
+        "Please run augenrules --load if you suspect there is a configuration that is not active"
+    ]
+}
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : Auditd | 6.3.3.x | Auditd controls updated] ***
+ok: [192.168.68.104] => {
+    "msg": "Auditd Controls handled in POST using template - updating /etc/auditd/rules.d/99_auditd.rules"
+}
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 6.3.4.1 | PATCH | Ensure the audit log file directory mode is configured] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : "6.3.4.2 | PATCH | Ensure audit log files mode is configured"
+"6.3.4.3 | PATCH | Ensure audit log files owner is configured"
+"6.3.4.4 | PATCH | Ensure only authorized groups are assigned ownership of audit log files"] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 6.3.4.5 | PATCH | Ensure audit configuration files mode is configured] ***
+ok: [192.168.68.104] => (item=/etc/audit/auditd.conf)
+ok: [192.168.68.104] => (item=/etc/audit/audit.rules)
+ok: [192.168.68.104] => (item=/etc/audit/audit-stop.rules)
+changed: [192.168.68.104] => (item=/etc/audit/plugins.d/sedispatch.conf)
+ok: [192.168.68.104] => (item=/etc/audit/rules.d/audit.rules)
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 6.3.4.6 | PATCH | Ensure audit configuration files owner is configured] ***
+ok: [192.168.68.104] => (item=/etc/audit/auditd.conf)
+ok: [192.168.68.104] => (item=/etc/audit/audit.rules)
+ok: [192.168.68.104] => (item=/etc/audit/audit-stop.rules)
+ok: [192.168.68.104] => (item=/etc/audit/plugins.d/sedispatch.conf)
+ok: [192.168.68.104] => (item=/etc/audit/rules.d/audit.rules)
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 6.3.4.7 | PATCH | Ensure audit configuration files group owner is configured] ***
+ok: [192.168.68.104] => (item=/etc/audit/auditd.conf)
+ok: [192.168.68.104] => (item=/etc/audit/audit.rules)
+ok: [192.168.68.104] => (item=/etc/audit/audit-stop.rules)
+ok: [192.168.68.104] => (item=/etc/audit/plugins.d/sedispatch.conf)
+ok: [192.168.68.104] => (item=/etc/audit/rules.d/audit.rules)
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 6.3.4.8 | PATCH | Ensure audit tools mode is configured] ***
+ok: [192.168.68.104] => (item=/sbin/auditctl)
+ok: [192.168.68.104] => (item=/sbin/aureport)
+ok: [192.168.68.104] => (item=/sbin/ausearch)
+ok: [192.168.68.104] => (item=/sbin/autrace)
+ok: [192.168.68.104] => (item=/sbin/auditd)
+ok: [192.168.68.104] => (item=/sbin/augenrules)
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 6.3.4.9 | PATCH | Ensure audit tools owner is configured] ***
+ok: [192.168.68.104] => (item=/sbin/auditctl)
+ok: [192.168.68.104] => (item=/sbin/aureport)
+ok: [192.168.68.104] => (item=/sbin/ausearch)
+ok: [192.168.68.104] => (item=/sbin/autrace)
+ok: [192.168.68.104] => (item=/sbin/auditd)
+ok: [192.168.68.104] => (item=/sbin/augenrules)
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 6.3.4.10 | PATCH | Ensure audit tools group owner is configured] ***
+ok: [192.168.68.104] => (item=/sbin/auditctl)
+ok: [192.168.68.104] => (item=/sbin/aureport)
+ok: [192.168.68.104] => (item=/sbin/ausearch)
+ok: [192.168.68.104] => (item=/sbin/autrace)
+ok: [192.168.68.104] => (item=/sbin/auditd)
+ok: [192.168.68.104] => (item=/sbin/augenrules)
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 7.1.1 | PATCH | Ensure permissions on /etc/passwd are configured] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 7.1.2 | PATCH | Ensure permissions on /etc/passwd- are configured] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 7.1.3 | PATCH | Ensure permissions on /etc/group are configured] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 7.1.4 | PATCH | Ensure permissions on /etc/group- are configured] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 7.1.5 | PATCH | Ensure permissions on /etc/shadow are configured] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 7.1.6 | PATCH | Ensure permissions on /etc/shadow- are configured] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 7.1.7 | PATCH | Ensure permissions on /etc/gshadow are configured] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 7.1.8 | PATCH | Ensure permissions on /etc/gshadow- are configured] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 7.1.9 | PATCH | Ensure permissions on /etc/shells are configured] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 7.1.10 | PATCH | Ensure permissions on /etc/security/opasswd are configured] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 7.1.11 | AUDIT | Ensure world writable files and directories are secured | Get list of world-writable files] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 7.1.11 | PATCH | Ensure no world writable files exist | Adjust world-writable files if they exist (Configurable)] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 7.1.11 | PATCH | Ensure no world writable files exist | Adjust world-writable directories add sticky bit] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 7.1.12 | AUDIT | Ensure no files or directories without an owner and a group exist | Get list files or directories] ***
+ok: [192.168.68.104] => (item=/)
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 7.1.12 | AUDIT | Ensure no files or directories without an owner and a group exist | Flatten no_user_items results for easier use] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 7.1.12 | AUDIT | Ensure no files or directories without an owner and a group exist | Alert on unowned files and directories] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 7.1.12 | PATCH | Ensure no files or directories without an owner and a group exist | Set files/directories to configured owner and group] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 7.1.12 | AUDIT | Set fact for manual task warning.] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 7.1.13 | AUDIT | Ensure SUID and SGID files are reviewed | Find SUID and SGID] ***
+ok: [192.168.68.104] => (item=/)
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 7.1.13 | AUDIT | Audit SUID executables | Flatten suid_executables results for easier use] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 7.1.13 | AUDIT | Audit SUID executables | Alert SUID executables exist] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 7.1.13 | PATCH | Audit SUID executables | Remove SUID bit] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 7.1.13 | AUDIT | Set fact for manual task warning.] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 7.2.1 | AUDIT | Ensure accounts in /etc/passwd use shadowed passwords | Get users not using shadowed passwords] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 7.2.1 | AUDIT | Ensure accounts in /etc/passwd use shadowed passwords | Warn on findings] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 7.2.1 | AUDIT | Set fact for manual task warning.] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 7.2.2 | AUDIT | Ensure /etc/shadow password fields are not empty | Find users with no password] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 7.2.2 | PATCH | Ensure /etc/shadow password fields are not empty | Lock users with empty password] ***
+skipping: [192.168.68.104] => (item=[]) 
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 7.2.3 | AUDIT | Ensure all groups in /etc/passwd exist in /etc/group | Check /etc/passwd entries] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 7.2.3 | AUDIT | Ensure all groups in /etc/passwd exist in /etc/group | Print warning about users with invalid GIDs missing GID entries in /etc/group] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 7.2.3 | AUDIT | Set fact for manual task warning.] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 7.2.4 | AUDIT | Ensure no duplicate UIDs exist | Check for duplicate UIDs] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 7.2.4 | AUDIT | Ensure no duplicate UIDs exist | Print warning about users with duplicate UIDs] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 7.2.4 | AUDIT | Set fact for manual task warning.] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 7.2.5 | AUDIT | Ensure no duplicate GIDs exist | Check for duplicate GIDs] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 7.2.5 | AUDIT | Ensure no duplicate GIDs exist | Print warning about users with duplicate GIDs] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 7.2.5 | AUDIT | Set fact for manual task warning.] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 7.2.6 | AUDIT | Ensure no duplicate user names exist | Check for duplicate User Names] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 7.2.6 | WARNING | Ensure no duplicate user names exist | Print warning about users with duplicate User Names] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 7.2.6 | AUDIT | Set fact for manual task warning.] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 7.2.7 | AUDIT | Ensure no duplicate group names exist | Check for duplicate group names] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 7.2.7 | AUDIT | Ensure no duplicate group names exist | Print warning about users with duplicate group names] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 7.2.7 | AUDIT | Set fact for manual task warning.] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 7.2.8 | PATCH | Ensure local interactive user home directories are configured | Create dir if absent] ***
+ok: [192.168.68.104] => (item=vboxuser)
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 7.2.8 | PATCH | Ensure local interactive user home directories are configured | Set group ACL] ***
+changed: [192.168.68.104] => (item=/home/vboxuser)
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 7.2.8 | PATCH | Ensure local interactive user home directories are configured | Set other ACL] ***
+ok: [192.168.68.104] => (item=/home/vboxuser)
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 7.2.9 | AUDIT | Ensure local interactive user dot files access is configured] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 7.2.9 | AUDIT | Ensure local interactive user dot files access is configured | Warning on files found] ***
+ok: [192.168.68.104] => {
+    "msg": [
+        "Warning!! Please investigate that hidden files found in users home directories match control requirements."
+    ]
+}
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 7.2.9 | AUDIT | Set fact for manual task warning.] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 7.2.9 | AUDIT | Ensure local interactive user dot files access is configured | Changes files if configured .bash_history & .netrc] ***
+skipping: [192.168.68.104] => (item=/home/vboxuser/.bash_logout) 
+skipping: [192.168.68.104] => (item=/home/vboxuser/.bashrc) 
+skipping: [192.168.68.104] => (item=/home/vboxuser/.bash_history) 
+skipping: [192.168.68.104] => (item=/home/vboxuser/.bash_profile) 
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 7.2.9 | AUDIT | Ensure local interactive user dot files access is configured | Changes files if configured file mode] ***
+skipping: [192.168.68.104] => (item=/home/vboxuser/.bash_logout) 
+skipping: [192.168.68.104] => (item=/home/vboxuser/.bashrc) 
+skipping: [192.168.68.104] => (item=/home/vboxuser/.bash_history) 
+skipping: [192.168.68.104] => (item=/home/vboxuser/.bash_profile) 
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 7.2.9 | AUDIT | Ensure local interactive user dot files access is configured | Changes files ownerships] ***
+skipping: [192.168.68.104] => (item=/home/vboxuser/.bash_logout) 
+skipping: [192.168.68.104] => (item=/home/vboxuser/.bashrc) 
+skipping: [192.168.68.104] => (item=/home/vboxuser/.bash_history) 
+skipping: [192.168.68.104] => (item=/home/vboxuser/.bash_profile) 
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 7.2.9 | PATCH | Ensure local interactive user dot files access is configured | Changes files if configured] ***
+skipping: [192.168.68.104] => (item=/home/vboxuser/.bash_logout) 
+skipping: [192.168.68.104] => (item=/home/vboxuser/.bashrc) 
+skipping: [192.168.68.104] => (item=/home/vboxuser/.bash_history) 
+skipping: [192.168.68.104] => (item=/home/vboxuser/.bash_profile) 
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : 7.2.9 | AUDIT | Ensure local interactive user dot files access is configured | rename .forward or .rhosts files] ***
+skipping: [192.168.68.104] => (item=/home/vboxuser/.bash_logout) 
+skipping: [192.168.68.104] => (item=/home/vboxuser/.bashrc) 
+skipping: [192.168.68.104] => (item=/home/vboxuser/.bash_history) 
+skipping: [192.168.68.104] => (item=/home/vboxuser/.bash_profile) 
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : POST | AUDITD | Set supported_syscalls variable] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : POST | AUDITD | Apply auditd template will for section 6.3.3 - only required rules will be added | stat file] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : POST | Apply auditd template for section 6.3.3.x] ***
+changed: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : Auditd template updated, validate as expected | AUDIT | Set fact for manual task warning.] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : POST | AUDITD | Apply auditd template will for section 4.1.3 - only required rules will be added | stat file] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : POST | Set up auditd user logging exceptions | setup file] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : POST | Gather the package facts after remediation] ***
+ok: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : POST | Update sysctl] ***
+changed: [192.168.68.104] => (item=60-kernel_sysctl.conf)
+changed: [192.168.68.104] => (item=60-disable_ipv6.conf)
+changed: [192.168.68.104] => (item=60-netipv4_sysctl.conf)
+changed: [192.168.68.104] => (item=60-netipv6_sysctl.conf)
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : Flush handlers] ***
+
+RUNNING HANDLER [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : Adding options for /dev/shm] ***
+changed: [192.168.68.104]
+
+RUNNING HANDLER [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : Remounting /dev/shm] ***
+changed: [192.168.68.104]
+
+RUNNING HANDLER [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : Reload sysctl] ***
+changed: [192.168.68.104]
+
+RUNNING HANDLER [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : Restart rsyslog] ***
+changed: [192.168.68.104]
+
+RUNNING HANDLER [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : Auditd immutable check] ***
+ok: [192.168.68.104]
+
+RUNNING HANDLER [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : Audit immutable fact] ***
+ok: [192.168.68.104] => {
+    "msg": "Reboot required for auditd to apply new rules as immutable set"
+}
+
+RUNNING HANDLER [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : Stop auditd process] ***
+changed: [192.168.68.104]
+
+RUNNING HANDLER [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : Start auditd process] ***
+changed: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : POST | Reboot system if changes require it and not skipped] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : POST | Warning a reboot required but skip option set] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : Reboot_required | AUDIT | Set fact for manual task warning.] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : Post Audit | Run post_remediation RHEL9-CIS audit] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : Post Audit | Capture audit data if json format] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : Post Audit | Set Fact for audit summary] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : Post Audit | Capture audit data if documentation format] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : Post Audit | Set Fact for audit summary] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : Create ansible facts directory if audit facts not present] ***
+changed: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : Create ansible facts file and levels applied if audit facts not present] ***
+changed: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : POST | FETCH | Fetch files and copy to controller] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : POST | FETCH | Copy files to location available to managed node] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : POST | FETCH | Fetch files and copy to controller | Warning if issues with fetch_audit_files] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : FETCH_AUDIT_FILES | AUDIT | Set fact for manual task warning.] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : Show Audit Summary] ***
+skipping: [192.168.68.104]
+
+TASK [/home/jellyfish/khengyang/qst-devops-assignment/task1-vm-hardening/ansible/RHEL9-CIS : If Warnings found Output count and control IDs affected] ***
+ok: [192.168.68.104] => {
+    "msg": "You have 4 Warning(s) that require investigating that are related to the following benchmark ID(s)  [1.1.1.9] [1.2.1.4] [2.1.22] [7.2.9]"
+}
+
+PLAY RECAP *********************************************************************
+192.168.68.104             : ok=435  changed=67   unreachable=0    failed=0    skipped=279  rescued=0    ignored=0   
+
