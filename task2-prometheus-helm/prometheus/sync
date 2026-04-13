@@ -1,0 +1,1 @@
+scp -r ~/khengyang/qst-devops-assignment/task2-prometheus-helm/prometheus vboxuser@192.168.68.104:~/

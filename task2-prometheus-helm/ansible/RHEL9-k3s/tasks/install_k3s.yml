@@ -1,0 +1,37 @@
+---
+- name: Download and install k3s
+  shell: curl -sfL https://get.k3s.io | sh -
+  args:
+    creates: /usr/local/bin/k3s
+
+- name: Wait for k3s to be ready
+  shell: /usr/local/bin/k3s kubectl get nodes
+  register: result
+  until: result.rc == 0
+  retries: 10
+  delay: 10
+
+- name: Create .kube directory for vboxuser
+  file:
+    path: /home/vboxuser/.kube
+    state: directory
+    owner: vboxuser
+    group: vboxuser
+    mode: '0755'
+
+- name: Copy k3s kubeconfig for vboxuser
+  copy:
+    src: /etc/rancher/k3s/k3s.yaml
+    dest: /home/vboxuser/.kube/config
+    remote_src: true
+    owner: vboxuser
+    group: vboxuser
+    mode: '0600'
+    
+- name: Set KUBECONFIG in vboxuser bashrc
+  lineinfile:
+    path: /home/vboxuser/.bashrc
+    line: 'export KUBECONFIG=~/.kube/config'
+    state: present
+    owner: vboxuser
+    group: vboxuser    

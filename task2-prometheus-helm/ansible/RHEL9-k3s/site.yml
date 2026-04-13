@@ -1,0 +1,7 @@
+---
+- name: Install k3s and Helm on Oracle Linux 9
+  hosts: rhel9
+  become: true
+  tasks:
+    - import_tasks: tasks/install_k3s.yml
+    - import_tasks: tasks/install_helm.yml
